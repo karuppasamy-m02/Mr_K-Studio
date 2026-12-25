@@ -1,12 +1,12 @@
-import React from 'react';
+﻿import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { siteConfig } from '@/data/config';
 import { ShieldCheck, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | MR K Digital Growth Agency',
-  description: 'Privacy Policy for MR K Digital Growth Agency. Learn how we collect, protect, and handle client information and inquiry data in compliance with Indian IT laws.',
+  title: 'Privacy Policy | VizCore Digital Consultancy',
+  description: 'Privacy Policy for VizCore Digital Consultancy. Learn how we collect, protect, and handle client information and inquiry data in compliance with Indian IT laws.',
   alternates: {
     canonical: `${siteConfig.domain}/privacy-policy`,
   },
@@ -17,13 +17,13 @@ export default function PrivacyPolicyPage() {
     <div className="pt-28 pb-20 bg-brand-deepBlack text-brand-warmWhite min-h-screen text-left">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         
-        <Link href="/" className="inline-flex items-center gap-1.5 text-xs font-mono text-brand-grey hover:text-brand-yellow transition-colors">
+        <Link href="/" className="inline-flex items-center gap-1.5 text-xs font-mono text-brand-grey hover:text-brand-amber transition-colors">
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to Home</span>
         </Link>
 
         <header className="space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-mono font-bold">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-amber/10 border border-brand-amber/30 text-brand-amber text-xs font-mono font-bold">
             <ShieldCheck className="w-3.5 h-3.5" />
             <span>LEGAL COMPLIANCE</span>
           </div>
@@ -31,7 +31,7 @@ export default function PrivacyPolicyPage() {
             Privacy Policy
           </h1>
           <p className="text-xs font-mono text-brand-grey">
-            Last updated: February 2026 · MR K Digital Growth Agency (Tiruchirappalli, Tamil Nadu)
+            Last updated: February 2026 · VizCore Digital Consultancy (Tiruchirappalli, Tamil Nadu)
           </p>
         </header>
 
@@ -39,7 +39,7 @@ export default function PrivacyPolicyPage() {
           <section className="space-y-3">
             <h2 className="text-base font-display font-bold text-brand-warmWhite uppercase">1. Introduction</h2>
             <p>
-              MR K Digital Growth Agency ("MR K", "we", "us", or "our"), founded and operated by Karuppasamy M in Tiruchirappalli, Tamil Nadu, India, respects your privacy and is dedicated to protecting the personal data of our website visitors, clients, and partners. This Privacy Policy details how we collect, utilize, disclose, and protect your information when you visit our website ({siteConfig.domain}) or interact with our digital marketing and branding services.
+              VizCore Digital Consultancy ("VizCore", "we", "us", or "our"), founded and operated by Karuppasamy M in Tiruchirappalli, Tamil Nadu, India, respects your privacy and is dedicated to protecting the personal data of our website visitors, clients, and partners. This Privacy Policy details how we collect, utilize, disclose, and protect your information when you visit our website ({siteConfig.domain}) or interact with our digital marketing and branding services.
             </p>
           </section>
 
@@ -85,7 +85,7 @@ export default function PrivacyPolicyPage() {
             </p>
             <div className="p-4 rounded-xl bg-brand-charcoal text-brand-warmWhite font-mono text-xs space-y-1">
               <p><strong>Karuppasamy M (Founder)</strong></p>
-              <p>MR K Digital Growth Agency</p>
+              <p>VizCore Digital Consultancy</p>
               <p>Trichy, Tamil Nadu, India</p>
               <p>Email: {siteConfig.contact.email}</p>
               <p>Phone: {siteConfig.contact.phone}</p>

@@ -1,28 +1,33 @@
 export const siteConfig = {
-  name: "MR K",
-  alternateNames: ["Mr K", "MRK", "MR K Digital Growth Agency"],
-  tagline: "We Don't Just Build Businesses. We Build Brands That Matter.",
-  description: "MR K is a premier digital branding and growth company founded by Karuppasamy M (Mr K) in Tiruchirappalli (Trichy), Tamil Nadu. We specialize in personal branding, high-converting website development, social media management, cinematic video editing, and performance SEO.",
+  name: "VizCore",
+  wordmark: "VIZCORE",
+  parentCompany: "MR K",
+  alternateNames: ["VizCore Digital Consultancy", "VizCore Studio", "the.vizcore", "VizCore Trichy"],
+  tagline: "Clarity. Speed. Digital Growth.",
+  headline: "Precision Digital Consultancy for Ambitious Brands.",
+  description:
+    "VizCore is a minimal, high-velocity digital consultancy based in Tiruchirappalli (Trichy), Tamil Nadu, India. We partner with founders and enterprises on brand strategy, web engineering, SEO & GEO (AI Search Optimization), performance marketing, and motion media.",
   domain: "https://mrk-pearl.vercel.app",
   canonicalDomain: "https://mrk-pearl.vercel.app",
   vercelUrl: "https://mrk-pearl.vercel.app",
-  
-  // Founder details
+  logo: "/logo/vizcore-logo.jpg",
+
+  // Leadership
   founder: {
     name: "Karuppasamy M",
-    alternateName: "Mr K",
-    jobTitle: "Founder & Digital Marketing Strategist",
-    bio: "Karuppasamy M (widely recognized as Mr K) is a seasoned digital growth strategist, brand architect, and founder of MR K Agency based in Tiruchirappalli, Tamil Nadu. With over 20+ enterprise and MSME client relationships, he leads multi-disciplinary teams across branding, web engineering, and performance marketing.",
-    image: "/logo/mrk-logo.png",
+    alternateName: "Founder, VizCore",
+    jobTitle: "Founder & Principal Digital Consultant",
+    bio: "Karuppasamy M is the founder and principal consultant behind VizCore, a precision-driven digital consultancy headquartered in Tiruchirappalli, Tamil Nadu. Working directly with business owners and leadership teams, he leads strategy across brand architecture, Next.js web engineering, SEO & GEO visibility, and high-retention motion media.",
+    image: "/logo/vizcore-logo.jpg",
     knowsAbout: [
-      "Digital Marketing",
-      "Personal Branding",
+      "Digital Consultancy",
+      "Brand Strategy & Identity Design",
       "Search Engine Optimization (SEO)",
-      "Web Engineering",
-      "Brand Identity Design",
-      "Video Production & Editing",
       "Generative Engine Optimization (GEO)",
-      "Conversion Rate Optimization (CRO)"
+      "Next.js Web Engineering",
+      "Conversion Rate Optimization (CRO)",
+      "Motion Graphics & Video Production",
+      "Performance Marketing & Paid Media"
     ]
   },
 
@@ -31,7 +36,7 @@ export const siteConfig = {
     phone: "+91 8270374293",
     whatsapp: "+91 8270374293",
     whatsappRaw: "918270374293",
-    email: "contact@mrkagency.com",
+    email: "hello@vizcore.in",
     address: {
       streetAddress: "Thillai Nagar Main Road",
       addressLocality: "Tiruchirappalli",
@@ -46,7 +51,7 @@ export const siteConfig = {
     openingHours: "Mo-Sa 09:00-19:00"
   },
 
-  // Geographic Service Areas
+  // Geographic Service Areas (Local & Regional SEO)
   serviceAreas: [
     "Tiruchirappalli (Trichy)",
     "Srirangam",
@@ -66,18 +71,20 @@ export const siteConfig = {
     "Coimbatore",
     "Chennai",
     "Tamil Nadu",
-    "All of India"
+    "India",
+    "Global"
   ],
 
   // Social & External Profiles
   socials: {
-    instagram: "https://instagram.com/mr_k_studio",
+    instagram: "https://www.instagram.com/the.vizcore/",
+    instagramHandle: "@the.vizcore",
     linkedin: "https://linkedin.com/in/karuppasamy-m",
-    youtube: "https://youtube.com/@mr_k_studio",
-    facebook: "https://facebook.com/mrkagency",
+    youtube: "https://youtube.com/@the.vizcore",
+    facebook: "https://facebook.com/the.vizcore",
     github: "https://github.com/karuppasamy-m02",
     behance: "https://behance.net/karuppasamym",
-    twitter: "https://x.com/mrk_agency",
-    googleBusiness: "https://g.page/r/mrk-agency-trichy"
+    twitter: "https://x.com/the_vizcore",
+    googleBusiness: "https://g.page/r/vizcore-trichy"
   }
 };

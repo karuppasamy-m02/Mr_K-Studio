@@ -1,4 +1,4 @@
-export interface BlogPost {
+﻿export interface BlogPost {
   slug: string;
   title: string;
   metaTitle: string;
@@ -23,15 +23,15 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'digital-marketing-cost-trichy-2026',
     title: 'How Much Does Digital Marketing Cost in Trichy? Complete 2026 Price Guide',
-    metaTitle: 'Digital Marketing Cost in Trichy (2026 Pricing Guide) | MR K',
+    metaTitle: 'Digital Marketing Cost in Trichy (2026 Pricing Guide) | VizCore',
     metaDescription: 'Complete 2026 breakdown of digital marketing costs in Trichy. Learn standard pricing for SEO, Meta ads, Google Ads, social media management, and web design.',
     category: 'Market Intelligence',
     date: '2026-02-15',
     readTime: '9 min read',
     author: {
-      name: 'Karuppasamy M (Mr K)',
+      name: 'Karuppasamy M',
       role: 'Founder & Principal Growth Architect',
-      avatar: '/logo/mrk-logo.png'
+      avatar: '/logo/vizcore-logo.jpg'
     },
     excerpt: 'An unfiltered, transparent breakdown of agency pricing in Tiruchirappalli. Discover what you should pay for SEO, paid ads, content creation, and website development—and how to avoid cheap agency traps.',
     tableOfContents: [
@@ -57,10 +57,10 @@ export const blogPosts: BlogPost[] = [
         <div class="my-6 overflow-x-auto">
           <table class="w-full text-left border-collapse border border-white/10 text-xs sm:text-sm">
             <thead>
-              <tr class="bg-white/5 text-brand-yellow font-display font-bold">
+              <tr class="bg-white/5 text-brand-amber font-display font-bold">
                 <th class="p-3 border border-white/10">Service Discipline</th>
                 <th class="p-3 border border-white/10">Budget / Freelance</th>
-                <th class="p-3 border border-white/10">Professional Agency (MR K Tier)</th>
+                <th class="p-3 border border-white/10">Professional Agency (VizCore Tier)</th>
                 <th class="p-3 border border-white/10">Expected Deliverables</th>
               </tr>
             </thead>
@@ -112,7 +112,7 @@ export const blogPosts: BlogPost[] = [
         <h2>Ad Spend vs. Agency Management Fees Explained</h2>
         <p>One critical concept that business owners must understand is the separation between <em>Management Fees</em> and <em>Media Spend</em>:</p>
         <ul>
-          <li><strong>Management / Retainer Fee:</strong> This is the payment made directly to the agency or expert (such as MR K) for strategy, copywriting, filming, video editing, technical setup, and daily campaign optimization.</li>
+          <li><strong>Management / Retainer Fee:</strong> This is the payment made directly to the agency or expert (such as VizCore) for strategy, copywriting, filming, video editing, technical setup, and daily campaign optimization.</li>
           <li><strong>Direct Ad Spend:</strong> This is the budget paid directly to Google, Meta (Facebook/Instagram), or LinkedIn via your company credit card.</li>
         </ul>
         <p>For a regional business in Trichy, a healthy starting media budget is between ₹15,000 and ₹40,000 per month for Meta and Google Ads. When managed properly with a 3x to 5x ROAS (Return On Ad Spend), a ₹30,000 ad spend should predictably generate ₹90,000 to ₹1,50,000+ in attributed gross revenue.</p>
@@ -143,15 +143,15 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'how-to-choose-branding-agency-trichy',
     title: 'How to Choose the Right Branding Agency in Trichy: The 7-Point Vetting Checklist',
-    metaTitle: 'How to Choose a Branding Agency in Trichy | Complete Guide | MR K',
+    metaTitle: 'How to Choose a Branding Agency in Trichy | Complete Guide | VizCore',
     metaDescription: 'Step-by-step framework to evaluate and choose a branding agency in Trichy. How to spot amateur graphic designers, review portfolios, and protect your brand identity.',
     category: 'Brand Strategy',
     date: '2026-02-10',
     readTime: '10 min read',
     author: {
-      name: 'Karuppasamy M (Mr K)',
+      name: 'Karuppasamy M',
       role: 'Founder & Principal Growth Architect',
-      avatar: '/logo/mrk-logo.png'
+      avatar: '/logo/vizcore-logo.jpg'
     },
     excerpt: 'Avoid paying for clip-art logos and generic Canva templates. Discover the 7 non-negotiable criteria for hiring a branding agency that creates lasting market authority in Tamil Nadu.',
     tableOfContents: [
@@ -186,31 +186,31 @@ export const blogPosts: BlogPost[] = [
         
         <div class="space-y-4 my-6">
           <div class="p-4 rounded-xl bg-white/5 border border-white/10">
-            <h4 class="text-brand-yellow font-bold text-sm mb-1">1. Do they conduct deep competitor and market discovery first?</h4>
+            <h4 class="text-brand-amber font-bold text-sm mb-1">1. Do they conduct deep competitor and market discovery first?</h4>
             <p class="text-xs text-brand-grey">A real agency will never design on Day 1. They will spend the first week researching your direct competitors in Trichy, Chennai, and nationally, identifying visual gaps in the category.</p>
           </div>
           <div class="p-4 rounded-xl bg-white/5 border border-white/10">
-            <h4 class="text-brand-yellow font-bold text-sm mb-1">2. Can they explain the psychological rationale behind their design choices?</h4>
+            <h4 class="text-brand-amber font-bold text-sm mb-1">2. Can they explain the psychological rationale behind their design choices?</h4>
             <p class="text-xs text-brand-grey">If an agency presents a logo and says "we made it because it looks modern", reject them. They should explain color psychology, kerning balance, optical weights, and why the emblem resonates with your target demographic.</p>
           </div>
           <div class="p-4 rounded-xl bg-white/5 border border-white/10">
-            <h4 class="text-brand-yellow font-bold text-sm mb-1">3. Do they deliver a comprehensive Brand Guidelines Manual?</h4>
+            <h4 class="text-brand-amber font-bold text-sm mb-1">3. Do they deliver a comprehensive Brand Guidelines Manual?</h4>
             <p class="text-xs text-brand-grey">A standalone PNG file is useless. You must receive a 30+ page brand manual detailing primary and secondary lockups, clear space rules, typography pairings, color codes (CMYK, RGB, HEX, Pantone), and improper usage rules.</p>
           </div>
           <div class="p-4 rounded-xl bg-white/5 border border-white/10">
-            <h4 class="text-brand-yellow font-bold text-sm mb-1">4. Is the identity responsive across modern digital screens?</h4>
+            <h4 class="text-brand-amber font-bold text-sm mb-1">4. Is the identity responsive across modern digital screens?</h4>
             <p class="text-xs text-brand-grey">In 2026, 85% of brand interactions happen on smartphones. The logo must have an ultra-simplified favicon/avatar mark that stays legible at 16x16 pixels.</p>
           </div>
           <div class="p-4 rounded-xl bg-white/5 border border-white/10">
-            <h4 class="text-brand-yellow font-bold text-sm mb-1">5. Do you retain 100% full intellectual property and vector source files?</h4>
+            <h4 class="text-brand-amber font-bold text-sm mb-1">5. Do you retain 100% full intellectual property and vector source files?</h4>
             <p class="text-xs text-brand-grey">Ensure the contract explicitly assigns full copyright to you and delivers native Adobe Illustrator (.AI), vector .EPS, and lossless .SVG files.</p>
           </div>
           <div class="p-4 rounded-xl bg-white/5 border border-white/10">
-            <h4 class="text-brand-yellow font-bold text-sm mb-1">6. Do they understand bilingual branding (English + Tamil)?</h4>
+            <h4 class="text-brand-amber font-bold text-sm mb-1">6. Do they understand bilingual branding (English + Tamil)?</h4>
             <p class="text-xs text-brand-grey">In Central Tamil Nadu, your brand must seamlessly transition between English corporate signage and regional Tamil print collateral without losing typographic elegance.</p>
           </div>
           <div class="p-4 rounded-xl bg-white/5 border border-white/10">
-            <h4 class="text-brand-yellow font-bold text-sm mb-1">7. Can they execute across digital and physical mediums?</h4>
+            <h4 class="text-brand-amber font-bold text-sm mb-1">7. Can they execute across digital and physical mediums?</h4>
             <p class="text-xs text-brand-grey">Branding does not stop at graphics. The agency should be capable of translating that identity into world-class websites, interior signage, vehicle wraps, and video assets.</p>
           </div>
         </div>
@@ -218,7 +218,7 @@ export const blogPosts: BlogPost[] = [
 
       <section id="deliverables">
         <h2>Essential Deliverables You Must Demand</h2>
-        <p>When you commission an identity project with MR K or any elite studio, ensure your contract specifies the following deliverables:</p>
+        <p>When you commission an identity project with VizCore or any elite studio, ensure your contract specifies the following deliverables:</p>
         <ul>
           <li><strong>Primary Logo Lockup:</strong> The full visual mark and wordmark for general use.</li>
           <li><strong>Horizontal & Vertical Lockups:</strong> Variations for narrow website navbars and tall hoarding signage.</li>
@@ -237,7 +237,7 @@ export const blogPosts: BlogPost[] = [
 
       <section id="conclusion">
         <h2>Action Plan for Business Founders</h2>
-        <p>Audit your current business cards, website, and social channels right now. Do they look cohesive, premium, and distinct from your local competitors? If not, schedule a branding consultation with Karuppasamy M at MR K to elevate your business into an iconic market leader.</p>
+        <p>Audit your current business cards, website, and social channels right now. Do they look cohesive, premium, and distinct from your local competitors? If not, schedule a branding consultation with Karuppasamy M at VizCore to elevate your business into an iconic market leader.</p>
       </section>
     `
   },
@@ -248,15 +248,15 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'why-every-trichy-business-needs-website',
     title: 'Why Every Trichy Business Needs a Custom Website in 2026 (Not Just an Instagram Page)',
-    metaTitle: 'Why Your Trichy Business Needs a Website in 2026 | MR K',
+    metaTitle: 'Why Your Trichy Business Needs a Website in 2026 | VizCore',
     metaDescription: 'Discover why relying solely on Instagram or Justdial is dangerous for Trichy businesses. How a custom Next.js website drives search leads and customer trust.',
     category: 'Digital Strategy',
     date: '2026-02-01',
     readTime: '8 min read',
     author: {
-      name: 'Karuppasamy M (Mr K)',
+      name: 'Karuppasamy M',
       role: 'Founder & Principal Growth Architect',
-      avatar: '/logo/mrk-logo.png'
+      avatar: '/logo/vizcore-logo.jpg'
     },
     excerpt: 'Relying exclusively on Instagram or Justdial leaves your business vulnerable to algorithmic decay. Here is why a custom website is your company’s single most valuable digital real estate.',
     tableOfContents: [
@@ -289,7 +289,7 @@ export const blogPosts: BlogPost[] = [
         <h2>High-Intent Google Searches vs. Passive Social Scrolling</h2>
         <p>Consider the psychology of your prospective buyer. There is a massive fundamental distinction between <strong>discovery traffic</strong> and <strong>intent traffic</strong>:</p>
         <div class="my-6 p-5 rounded-2xl bg-brand-charcoal border border-white/10 space-y-3">
-          <h4 class="text-brand-yellow font-bold">The Buyer Mindset Difference:</h4>
+          <h4 class="text-brand-amber font-bold">The Buyer Mindset Difference:</h4>
           <p class="text-xs text-brand-grey leading-relaxed">
             When someone is scrolling Instagram at 10 PM, they are looking for entertainment. If they see your ad, they are passively interested, but they were not actively looking to hire you at that exact second.
           </p>
@@ -304,7 +304,7 @@ export const blogPosts: BlogPost[] = [
         <h2>Why Next.js Outperforms Traditional WordPress</h2>
         <p>If you decide to build a website, the underlying engineering architecture matters immensely. For years, local agencies in Trichy sold slow, clunky WordPress websites packed with 35 different third-party plugins.</p>
         <p>The problem? These WordPress sites take 6 to 10 seconds to load on mobile 4G connections. Studies by Google show that <strong>53% of mobile visitors abandon a website if it takes longer than 3 seconds to load.</strong></p>
-        <p>At MR K, we engineer websites using <strong>Next.js 14, React, and Tailwind CSS</strong>. Here is how modern custom engineering transforms your business outcomes:</p>
+        <p>At VizCore, we engineer websites using <strong>Next.js 14, React, and Tailwind CSS</strong>. Here is how modern custom engineering transforms your business outcomes:</p>
         <ul>
           <li><strong>Instantaneous Sub-Second Loading:</strong> Pages load in less than 0.8 seconds, delivering a lightning-fast experience that keeps users engaged.</li>
           <li><strong>100% Core Web Vitals Pass Rate:</strong> Flawless performance metrics that Google’s ranking algorithms heavily favor over sluggish sites.</li>
@@ -327,7 +327,7 @@ export const blogPosts: BlogPost[] = [
       <section id="summary">
         <h2>The Strategic Takeaway for Trichy Entrepreneurs</h2>
         <p>Social media is for generating awareness; your website is for closing transactions and building long-term enterprise equity. Treat your digital assets with the same seriousness you treat your physical properties.</p>
-        <p>To inspect your current website's speed, SEO compliance, and conversion efficiency, connect with Karuppasamy M at MR K for a comprehensive technical evaluation.</p>
+        <p>To inspect your current website's speed, SEO compliance, and conversion efficiency, connect with Karuppasamy M at VizCore for a comprehensive technical evaluation.</p>
       </section>
     `
   },
@@ -338,106 +338,106 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'local-seo-trichy-google-maps-ranking-guide',
     title: 'How to Rank #1 on Google Maps in Trichy (Local SEO 2026 Strategy)',
-    metaTitle: 'Google Maps Local 3-Pack Ranking Guide for Trichy Businesses | MR K',
+    metaTitle: 'Google Maps Local 3-Pack Ranking Guide for Trichy Businesses | VizCore',
     metaDescription: 'Step-by-step masterclass on ranking your Trichy business in Google Maps Local 3-Pack. NAP consistency, review velocity, and geotagged citations.',
     category: 'Search Engine Optimization',
     date: '2026-01-28',
     readTime: '7 min read',
     author: {
-      name: 'Karuppasamy M (Mr K)',
+      name: 'Karuppasamy M',
       role: 'Founder & Principal Growth Architect',
-      avatar: '/logo/mrk-logo.png'
+      avatar: '/logo/vizcore-logo.jpg'
     },
     excerpt: 'Detailed blueprint for capturing the coveted top 3 spots in Google Maps searches across Thillai Nagar, Srirangam, and Cantonment.'
   },
   {
     slug: 'meta-ads-vs-google-ads-tamil-nadu-businesses',
     title: 'Meta Ads vs. Google Ads: Which is Better for Tamil Nadu Businesses?',
-    metaTitle: 'Meta Ads vs Google Ads in Tamil Nadu: Which Has Higher ROI? | MR K',
+    metaTitle: 'Meta Ads vs Google Ads in Tamil Nadu: Which Has Higher ROI? | VizCore',
     metaDescription: 'Comparing Facebook/Instagram Ads with Google Search Ads for regional Indian businesses. Conversion rates, cost per lead, and budget allocation frameworks.',
     category: 'Paid Advertising',
     date: '2026-01-20',
     readTime: '6 min read',
     author: {
-      name: 'Karuppasamy M (Mr K)',
+      name: 'Karuppasamy M',
       role: 'Founder & Principal Growth Architect',
-      avatar: '/logo/mrk-logo.png'
+      avatar: '/logo/vizcore-logo.jpg'
     },
     excerpt: 'Stop wasting ad money on the wrong platform. Learn when to invest in Google Search intent versus Meta visual storytelling.'
   },
   {
     slug: 'personal-branding-for-business-founders-india',
     title: 'The Founder Advantage: Why Personal Branding is the Ultimate B2B Moat',
-    metaTitle: 'Personal Branding for Founders in India (LinkedIn & Video Strategy) | MR K',
+    metaTitle: 'Personal Branding for Founders in India (LinkedIn & Video Strategy) | VizCore',
     metaDescription: 'How business founders in Tier-2 and Tier-3 Indian cities can leverage LinkedIn and short-form video to build personal authority and win enterprise contracts.',
     category: 'Personal Branding',
     date: '2026-01-12',
     readTime: '8 min read',
     author: {
-      name: 'Karuppasamy M (Mr K)',
+      name: 'Karuppasamy M',
       role: 'Founder & Principal Growth Architect',
-      avatar: '/logo/mrk-logo.png'
+      avatar: '/logo/vizcore-logo.jpg'
     },
     excerpt: 'People do business with people they trust. Discover how Karuppasamy M helps CEOs establish undisputed industry authority.'
   },
   {
     slug: 'short-form-video-reels-strategy-regional-brands',
     title: 'How Regional Tamil Brands Can Go Viral on Instagram Reels and YouTube Shorts',
-    metaTitle: 'Instagram Reels Video Strategy for Tamil Nadu Businesses | MR K',
+    metaTitle: 'Instagram Reels Video Strategy for Tamil Nadu Businesses | VizCore',
     metaDescription: 'Scripting hooks, kinetic typography, and algorithmic distribution frameworks for short-form video marketing in Tamil Nadu.',
     category: 'Creative Media',
     date: '2026-01-05',
     readTime: '7 min read',
     author: {
-      name: 'Karuppasamy M (Mr K)',
+      name: 'Karuppasamy M',
       role: 'Founder & Principal Growth Architect',
-      avatar: '/logo/mrk-logo.png'
+      avatar: '/logo/vizcore-logo.jpg'
     },
     excerpt: 'How to craft the crucial first 3 seconds of video content to capture viewer retention and drive commercial inquiries.'
   },
   {
     slug: 'healthcare-hospital-marketing-trichy-compliance',
     title: 'Hospital & Clinic Digital Marketing: Patient Acquisition Without Violating Medical Ethics',
-    metaTitle: 'Healthcare & Clinic Marketing Guide in Trichy | MR K Growth Agency',
+    metaTitle: 'Healthcare & Clinic Marketing Guide in Trichy | VizCore Growth Agency',
     metaDescription: 'Ethical, compliant digital marketing strategies for hospitals, dental clinics, and doctors in Thillai Nagar and Central Tamil Nadu.',
     category: 'Healthcare Marketing',
     date: '2025-12-22',
     readTime: '9 min read',
     author: {
-      name: 'Karuppasamy M (Mr K)',
+      name: 'Karuppasamy M',
       role: 'Founder & Principal Growth Architect',
-      avatar: '/logo/mrk-logo.png'
+      avatar: '/logo/vizcore-logo.jpg'
     },
     excerpt: 'Build patient trust, rank for medical specialty searches, and streamline appointment booking without compromising medical integrity.'
   },
   {
     slug: 'b2b-export-marketing-manufacturing-tamil-nadu',
     title: 'B2B Digital Export Marketing: Connecting Tamil Nadu Manufacturers With Global Buyers',
-    metaTitle: 'B2B Digital Marketing for Indian Exporters & Manufacturers | MR K',
+    metaTitle: 'B2B Digital Marketing for Indian Exporters & Manufacturers | VizCore',
     metaDescription: 'How industrial units, textile exporters in Karur, and engineering firms in Coimbatore can use digital channels to secure overseas contracts.',
     category: 'B2B & Export',
     date: '2025-12-14',
     readTime: '8 min read',
     author: {
-      name: 'Karuppasamy M (Mr K)',
+      name: 'Karuppasamy M',
       role: 'Founder & Principal Growth Architect',
-      avatar: '/logo/mrk-logo.png'
+      avatar: '/logo/vizcore-logo.jpg'
     },
     excerpt: 'Replace expensive international trade show travel with 24/7 digital showrooms and targeted LinkedIn procurement funnels.'
   },
   {
     slug: 'generative-engine-optimization-geo-future-of-seo',
     title: 'What is GEO? How to Optimize Your Website for ChatGPT, Claude, and Perplexity',
-    metaTitle: 'Generative Engine Optimization (GEO) Explained | The Future of SEO | MR K',
+    metaTitle: 'Generative Engine Optimization (GEO) Explained | The Future of SEO | VizCore',
     metaDescription: 'How AI search engines like Perplexity, ChatGPT Search, and Google Gemini select sources. The role of llms.txt, JSON-LD schemas, and entity graphs.',
     category: 'AI & Future Search',
     date: '2025-12-05',
     readTime: '10 min read',
     author: {
-      name: 'Karuppasamy M (Mr K)',
+      name: 'Karuppasamy M',
       role: 'Founder & Principal Growth Architect',
-      avatar: '/logo/mrk-logo.png'
+      avatar: '/logo/vizcore-logo.jpg'
     },
-    excerpt: 'Traditional search is evolving into AI synthesis. Learn how MR K prepares forward-thinking brands to be the AI-recommended choice.'
+    excerpt: 'Traditional search is evolving into AI synthesis. Learn how VizCore prepares forward-thinking brands to be the AI-recommended choice.'
   }
 ];

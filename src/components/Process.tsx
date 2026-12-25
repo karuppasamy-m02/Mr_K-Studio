@@ -1,81 +1,73 @@
+'use client';
+
 import React from 'react';
-import { Search, Compass, Code, TrendingUp, Sparkles } from 'lucide-react';
+import { motion } from 'framer-motion';
+
+const steps = [
+  {
+    step: '01',
+    title: 'Audit & Clarity',
+    desc: 'We dissect your positioning, search visibility, competitors, and conversion leaks to define a razor-sharp roadmap.',
+  },
+  {
+    step: '02',
+    title: 'System Design',
+    desc: 'Minimal brand language, wireframe architecture, typography, and motion principles aligned to your target buyer.',
+  },
+  {
+    step: '03',
+    title: 'Build & Optimize',
+    desc: 'Sub-second Next.js engineering, kinetic animation polish, full technical SEO, structured JSON-LD, and GEO manifests.',
+  },
+  {
+    step: '04',
+    title: 'Launch & Scale',
+    desc: 'Deploy on global edge infrastructure, track conversion KPIs, and iterate with campaigns and high-retention motion media.',
+  },
+];
 
 export default function Process() {
-  const steps = [
-    {
-      num: "01",
-      icon: Search,
-      title: "Discovery & Market Audit",
-      desc: "We analyze your regional competitors in Trichy and Tamil Nadu, audit your customer touchpoints, and uncover high-intent market gaps."
-    },
-    {
-      num: "02",
-      icon: Compass,
-      title: "Strategic Brand Architecture",
-      desc: "Crafting memorable identity systems, positioning manifestos, and messaging guidelines that immediately set you apart from generic operators."
-    },
-    {
-      num: "03",
-      icon: Code,
-      title: "High-Performance Engineering",
-      desc: "Developing bespoke Next.js websites, mobile-first sales funnels, and cinematic video assets optimized for sub-second load times."
-    },
-    {
-      num: "04",
-      icon: TrendingUp,
-      title: "Local Dominance & Scaling",
-      desc: "Deploying Google Business Profile ranking, hyper-targeted Meta/Google ad campaigns, and automated WhatsApp inquiry funnels."
-    }
-  ];
-
   return (
-    <section className="py-24 bg-[#0A0A0A] border-t border-white/[0.08]">
+    <section className="relative py-20 sm:py-28 bg-[#060606] border-t border-white/[0.08] overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        {/* Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-mono uppercase tracking-widest">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Execution Framework</span>
+        <div className="max-w-2xl mb-14 space-y-4">
+          <div className="flex items-center gap-3 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-[#FFC107]">
+            <span className="w-6 h-px bg-[#FFC107]" />
+            <span>Methodology</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-display font-black text-brand-warmWhite uppercase tracking-tight">
-            THE 4-STAGE GROWTH SPRINT
+          <h2 className="font-display font-bold text-3xl sm:text-5xl text-white uppercase leading-[1.02] tracking-tight">
+            Four focused stages from <span className="text-[#FFC107]">brief to launch.</span>
           </h2>
-          <p className="text-xs sm:text-sm text-brand-grey max-w-xl mx-auto">
-            How Karuppasamy M and the MR K team consistently transform ambitious businesses into category leaders.
-          </p>
         </div>
 
-        {/* Steps Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {steps.map((step) => {
-            const Icon = step.icon;
-            return (
-              <div
-                key={step.num}
-                className="bg-[#0E0E0E] border border-white/[0.08] hover:border-brand-yellow/50 p-7 rounded-2xl relative transition-all duration-300 group text-left"
-              >
-                <span className="font-display font-black text-3xl text-white/10 group-hover:text-brand-yellow/30 transition-colors block mb-4">
-                  {step.num}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 relative">
+          {/* Connecting desktop hairline */}
+          <div className="hidden lg:block absolute top-11 left-0 right-0 h-px bg-gradient-to-r from-[#FFC107]/40 via-white/10 to-transparent pointer-events-none" />
+
+          {steps.map((item, idx) => (
+            <motion.div
+              key={item.step}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.25 }}
+              transition={{ duration: 0.55, delay: idx * 0.09, ease: [0.16, 1, 0.3, 1] }}
+              className="relative p-6 sm:p-7 rounded-2xl bg-[#0E0E0E] border border-white/[0.08] hover:border-[#FFC107]/40 transition-colors flex flex-col justify-between gap-6 group"
+            >
+              <div className="flex items-center justify-between">
+                <span className="inline-flex items-center justify-center w-10 h-10 rounded-full border border-[#FFC107]/40 bg-[#FFC107]/10 font-mono text-xs font-semibold text-[#FFC107]">
+                  {item.step}
                 </span>
-                
-                <div className="w-10 h-10 rounded-xl bg-brand-charcoal text-brand-yellow border border-brand-yellow/20 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
-                  <Icon className="w-5 h-5" />
-                </div>
-
-                <h3 className="font-display font-bold text-base text-brand-warmWhite mb-2 group-hover:text-brand-yellow transition-colors">
-                  {step.title}
-                </h3>
-                
-                <p className="text-xs text-brand-grey leading-relaxed">
-                  {step.desc}
-                </p>
+                <span className="font-mono text-[10px] uppercase tracking-widest text-[#6E6E75] group-hover:text-white transition-colors">
+                  Phase {idx + 1}
+                </span>
               </div>
-            );
-          })}
+              <div className="space-y-2.5">
+                <h3 className="font-display font-bold text-xl text-white">{item.title}</h3>
+                <p className="text-sm text-[#9A9AA0] leading-relaxed">{item.desc}</p>
+              </div>
+            </motion.div>
+          ))}
         </div>
-
       </div>
     </section>
   );

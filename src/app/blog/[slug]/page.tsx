@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return {};
 
   return {
-    title: `${post.title} | MR K Insights`,
+    title: `${post.title} | VizCore Insights`,
     description: post.metaDescription,
     alternates: {
       canonical: `${siteConfig.domain}/blog/${post.slug}`,
@@ -64,7 +64,7 @@ export default function BlogPostPage({ params }: Props) {
     },
     headline: post.title,
     description: post.metaDescription,
-    image: `${siteConfig.domain}/logo/mrk-logo.png`,
+    image: `${siteConfig.domain}/logo/vizcore-logo.jpg`,
     author: {
       '@type': 'Person',
       name: 'Karuppasamy M',
@@ -75,7 +75,7 @@ export default function BlogPostPage({ params }: Props) {
       name: siteConfig.name,
       logo: {
         '@type': 'ImageObject',
-        url: `${siteConfig.domain}/logo/mrk-logo.png`,
+        url: `${siteConfig.domain}/logo/vizcore-logo.jpg`,
       },
     },
     datePublished: post.date,
@@ -105,16 +105,16 @@ export default function BlogPostPage({ params }: Props) {
         
         {/* Back Link & Breadcrumbs */}
         <div className="flex items-center justify-between text-xs font-mono text-brand-grey border-b border-white/5 pb-4">
-          <Link href="/blog" className="inline-flex items-center gap-1.5 hover:text-brand-yellow transition-colors">
+          <Link href="/blog" className="inline-flex items-center gap-1.5 hover:text-brand-amber transition-colors">
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to All Articles</span>
           </Link>
-          <span className="text-brand-yellow">{post.category}</span>
+          <span className="text-brand-amber">{post.category}</span>
         </div>
 
         {/* Article Header */}
         <header className="space-y-6">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-mono font-bold">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-amber/10 border border-brand-amber/30 text-brand-amber text-xs font-mono font-bold">
             <Sparkles className="w-3.5 h-3.5" />
             <span>IN-DEPTH INDUSTRY ANALYSIS</span>
           </div>
@@ -125,16 +125,16 @@ export default function BlogPostPage({ params }: Props) {
 
           <div className="flex flex-wrap items-center justify-between gap-4 py-4 border-y border-white/10 text-xs text-brand-grey">
             <div className="flex items-center gap-3">
-              <div className="relative w-10 h-10 rounded-full overflow-hidden border border-brand-yellow/40">
+              <div className="relative w-10 h-10 rounded-full overflow-hidden border border-brand-amber/40">
                 <Image
-                  src="/logo/mrk-logo.png"
+                  src="/logo/vizcore-logo.jpg"
                   alt="Karuppasamy M"
                   fill
                   className="object-cover"
                 />
               </div>
               <div>
-                <Link href="/about/karuppasamy-m" className="font-display font-bold text-brand-warmWhite hover:text-brand-yellow block">
+                <Link href="/about/karuppasamy-m" className="font-display font-bold text-brand-warmWhite hover:text-brand-amber block">
                   {post.author.name}
                 </Link>
                 <span className="text-[11px] font-mono text-brand-grey">{post.author.role}</span>
@@ -143,11 +143,11 @@ export default function BlogPostPage({ params }: Props) {
 
             <div className="flex items-center gap-4 font-mono text-xs">
               <span className="flex items-center gap-1">
-                <Calendar className="w-3.5 h-3.5 text-brand-yellow" />
+                <Calendar className="w-3.5 h-3.5 text-brand-amber" />
                 {post.date}
               </span>
               <span className="flex items-center gap-1">
-                <Clock className="w-3.5 h-3.5 text-brand-yellow" />
+                <Clock className="w-3.5 h-3.5 text-brand-amber" />
                 {post.readTime}
               </span>
             </div>
@@ -157,14 +157,14 @@ export default function BlogPostPage({ params }: Props) {
         {/* Table of Contents */}
         {post.tableOfContents && post.tableOfContents.length > 0 && (
           <nav aria-label="Table of contents" className="p-6 rounded-2xl bg-brand-charcoal border border-white/10 space-y-3">
-            <h2 className="text-xs font-mono uppercase tracking-widest text-brand-yellow font-bold">
+            <h2 className="text-xs font-mono uppercase tracking-widest text-brand-amber font-bold">
               TABLE OF CONTENTS
             </h2>
             <ul className="space-y-2 text-xs sm:text-sm text-brand-grey">
               {post.tableOfContents.map((toc, idx) => (
                 <li key={idx}>
-                  <a href={`#${toc.id}`} className="hover:text-brand-yellow transition-colors flex items-center gap-2">
-                    <span className="text-brand-yellow font-mono text-xs">0{idx + 1}.</span>
+                  <a href={`#${toc.id}`} className="hover:text-brand-amber transition-colors flex items-center gap-2">
+                    <span className="text-brand-amber font-mono text-xs">0{idx + 1}.</span>
                     <span>{toc.title}</span>
                   </a>
                 </li>
@@ -188,7 +188,7 @@ export default function BlogPostPage({ params }: Props) {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-brand-yellow text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-[#F2CA2C] transition-all"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-brand-amber text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-[#F2CA2C] transition-all"
             >
               <MessageSquare className="w-4 h-4" />
               <span>Request Private Masterclass Briefing</span>
@@ -198,26 +198,26 @@ export default function BlogPostPage({ params }: Props) {
 
         {/* Author Bio Box */}
         <section className="p-6 sm:p-8 rounded-3xl bg-[#0E0E0E] border border-white/10 flex flex-col sm:flex-row items-center gap-6">
-          <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-brand-yellow shrink-0">
+          <div className="relative w-20 h-20 rounded-full overflow-hidden border-2 border-brand-amber shrink-0">
             <Image
-              src="/logo/mrk-logo.png"
+              src="/logo/vizcore-logo.jpg"
               alt="Karuppasamy M"
               fill
               className="object-cover"
             />
           </div>
           <div className="space-y-2 text-left">
-            <span className="text-[11px] font-mono uppercase tracking-widest text-brand-yellow font-bold block">
+            <span className="text-[11px] font-mono uppercase tracking-widest text-brand-amber font-bold block">
               WRITTEN BY THE FOUNDER
             </span>
             <h3 className="text-lg font-display font-bold text-brand-warmWhite">
-              Karuppasamy M (Mr K)
+              Karuppasamy M (VizCore)
             </h3>
             <p className="text-xs text-brand-grey leading-relaxed">
-              Founder of MR K Digital Growth Agency in Tiruchirappalli, Tamil Nadu. Karuppasamy combines performance advertising, brand architecture, and modern web engineering to scale regional and national enterprises.
+              Founder of VizCore Digital Consultancy in Tiruchirappalli, Tamil Nadu. Karuppasamy combines performance advertising, brand architecture, and modern web engineering to scale regional and national enterprises.
             </p>
             <div className="pt-2">
-              <Link href="/about/karuppasamy-m" className="text-xs font-bold text-brand-yellow inline-flex items-center gap-1 hover:underline">
+              <Link href="/about/karuppasamy-m" className="text-xs font-bold text-brand-amber inline-flex items-center gap-1 hover:underline">
                 <span>View Full Founder Profile & Credentials</span>
                 <ArrowRight className="w-3 h-3" />
               </Link>
@@ -226,7 +226,7 @@ export default function BlogPostPage({ params }: Props) {
         </section>
 
         {/* Bottom Consultation CTA */}
-        <div className="p-8 rounded-3xl bg-gradient-to-r from-brand-secondaryBlack to-brand-charcoal border border-brand-yellow/30 flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div className="p-8 rounded-3xl bg-gradient-to-r from-brand-secondaryBlack to-brand-charcoal border border-brand-amber/30 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="space-y-1">
             <h4 className="text-lg font-display font-bold text-brand-warmWhite uppercase">
               Need these strategies implemented in your business?
@@ -241,9 +241,9 @@ export default function BlogPostPage({ params }: Props) {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 sm:flex-none px-6 py-3 bg-brand-yellow text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-[#F2CA2C] transition-all flex items-center justify-center gap-2"
+              className="flex-1 sm:flex-none px-6 py-3 bg-brand-amber text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-[#F2CA2C] transition-all flex items-center justify-center gap-2"
             >
-              <span>WhatsApp Mr K</span>
+              <span>WhatsApp VizCore</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </a>
           </div>

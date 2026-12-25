@@ -1,155 +1,145 @@
 'use client';
 
 import React, { useState } from 'react';
-import { motion } from 'framer-motion';
-import { 
-  Sparkles, 
-  Share2, 
-  Film, 
-  Globe, 
-  TrendingUp, 
-  MapPin, 
-  Bot, 
-  ArrowRight, 
-  Check,
-  MessageSquare
-} from 'lucide-react';
-import { servicesData } from '../data/services';
-import { buildWhatsAppUrl, formatServiceQuoteMessage } from '../utils/whatsapp';
+import { motion, AnimatePresence } from 'framer-motion';
+import { ArrowUpRight, Check } from 'lucide-react';
+import { servicesData } from '@/data/services';
+import { formatServiceQuoteMessage, buildWhatsAppUrl } from '@/utils/whatsapp';
 
 export default function Services() {
-  const [selectedService, setSelectedService] = useState(null);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const activeService = servicesData[activeIndex];
 
-  const iconMap = {
-    Sparkles: Sparkles,
-    Share2: Share2,
-    Film: Film,
-    Globe: Globe,
-    TrendingUp: TrendingUp,
-    MapPin: MapPin,
-    Bot: Bot,
-  };
-
-  const handleGetQuote = (serviceTitle) => {
-    const message = formatServiceQuoteMessage(serviceTitle);
-    const url = buildWhatsAppUrl(message);
+  const handleQuote = (title) => {
+    const url = buildWhatsAppUrl(formatServiceQuoteMessage(title));
     window.open(url, '_blank');
   };
 
   return (
-    <section id="services" className="relative py-28 bg-brand-secondaryBlack border-t border-white/5 overflow-hidden">
-      {/* Background Lighting */}
-      <div className="absolute top-1/4 left-10 w-[500px] h-[500px] bg-brand-yellow/5 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-1/4 right-10 w-[450px] h-[450px] bg-amber-500/5 rounded-full blur-[120px] pointer-events-none" />
-
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
-        {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-20 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-semibold uppercase tracking-widest font-display">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Core Capabilities</span>
+    <section id="services" className="relative py-20 sm:py-28 bg-[#0A0A0A] border-t border-white/[0.08] overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Header */}
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 pb-8 border-b border-white/[0.08]">
+          <div className="space-y-4 max-w-2xl">
+            <div className="flex items-center gap-3 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-[#FFC107]">
+              <span className="w-6 h-px bg-[#FFC107]" />
+              <span>Capabilities — 07 Disciplines</span>
+            </div>
+            <h2 className="font-display font-bold text-3xl sm:text-5xl text-white uppercase leading-[1.02] tracking-tight">
+              Digital systems built to <span className="text-[#FFC107]">scale cleanly.</span>
+            </h2>
           </div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-black text-brand-warmWhite uppercase tracking-tight">
-            Comprehensive Growth Services
-          </h2>
-          <p className="text-base text-brand-grey max-w-2xl mx-auto leading-relaxed">
-            Every service is engineered with deliberate focus on creative excellence, modern technical execution, and commercial results for your business.
+          <p className="text-sm text-[#9A9AA0] max-w-sm leading-relaxed">
+            Select any capability below to explore deliverables, strategic focus, and consultation options.
           </p>
         </div>
 
-        {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
-          {servicesData.map((svc, idx) => {
-            const Icon = iconMap[svc.icon] || Sparkles;
-
-            return (
-              <motion.article
-                key={svc.id}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-40px" }}
-                transition={{ duration: 0.5, delay: idx * 0.08 }}
-                className="relative glass-panel glass-panel-hover rounded-3xl p-7 flex flex-col justify-between border border-white/10 group overflow-hidden"
-              >
-                {/* Background Subtle Gradient Glow */}
-                <div className={`absolute top-0 right-0 w-44 h-44 bg-gradient-to-bl ${svc.accentGlow} rounded-bl-full pointer-events-none transition-all duration-500 group-hover:scale-125`} />
-
-                <div>
-                  {/* Top Bar: Number & Icon */}
-                  <div className="flex items-center justify-between mb-6">
-                    <span className="font-display font-black text-3xl text-white/20 group-hover:text-brand-yellow/40 transition-colors">
-                      {svc.number}
+        {/* Interactive Minimal Split Layout */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          {/* Left: Service Selector Index */}
+          <div className="lg:col-span-5 divide-y divide-white/[0.08] border-y border-white/[0.08]">
+            {servicesData.map((service, idx) => {
+              const isActive = idx === activeIndex;
+              return (
+                <button
+                  key={service.id}
+                  type="button"
+                  onClick={() => setActiveIndex(idx)}
+                  className={`relative w-full text-left py-4 sm:py-5 px-3 sm:px-4 flex items-center justify-between gap-4 transition-colors duration-200 ${
+                    isActive ? 'text-white' : 'text-[#8A8A92] hover:text-white'
+                  }`}
+                >
+                  {isActive && (
+                    <motion.span
+                      layoutId="service-active-bar"
+                      transition={{ type: 'spring', stiffness: 360, damping: 32 }}
+                      className="absolute inset-0 bg-[#FFC107]/[0.07] border-l-2 border-[#FFC107] pointer-events-none"
+                    />
+                  )}
+                  <span className="relative z-10 flex items-center gap-4 min-w-0">
+                    <span
+                      className={`font-mono text-xs shrink-0 ${
+                        isActive ? 'text-[#FFC107] font-semibold' : 'text-[#6E6E75]'
+                      }`}
+                    >
+                      {service.number}
                     </span>
-                    <div className="p-3.5 rounded-2xl bg-brand-charcoal text-brand-yellow border border-brand-yellow/20 group-hover:border-brand-yellow group-hover:scale-110 transition-all duration-300 shadow-md">
-                      <Icon className="w-6 h-6" />
-                    </div>
-                  </div>
+                    <span className="font-display font-semibold text-base sm:text-lg tracking-tight truncate">
+                      {service.title}
+                    </span>
+                  </span>
+                  <ArrowUpRight
+                    className={`relative z-10 w-4 h-4 shrink-0 transition-transform duration-200 ${
+                      isActive ? 'text-[#FFC107] translate-x-0.5 -translate-y-0.5' : 'opacity-40'
+                    }`}
+                  />
+                </button>
+              );
+            })}
+          </div>
 
-                  {/* Title & Tagline */}
-                  <h3 className="text-xl font-display font-bold text-brand-warmWhite mb-2 group-hover:text-brand-yellow transition-colors leading-snug">
-                    {svc.title}
-                  </h3>
-                  <p className="text-xs text-brand-yellow font-medium mb-3 italic">
-                    "{svc.tagline}"
-                  </p>
-                  <p className="text-xs text-brand-grey leading-relaxed mb-6">
-                    {svc.description}
-                  </p>
+          {/* Right: Animated Detail Panel */}
+          <div className="lg:col-span-7">
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeService.id}
+                initial={{ opacity: 0, y: 14 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -10 }}
+                transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
+                className="p-6 sm:p-10 rounded-3xl bg-[#111111] border border-white/[0.09] space-y-7 relative overflow-hidden"
+              >
+                <div className="absolute top-0 right-0 w-48 h-48 bg-[#FFC107]/[0.06] rounded-full blur-3xl pointer-events-none" />
 
-                  {/* Deliverables List */}
-                  <div className="space-y-2 pt-4 border-t border-white/5 mb-6">
-                    <p className="text-[11px] uppercase tracking-wider text-brand-warmWhite font-bold font-display">
-                      Key Deliverables:
-                    </p>
-                    <ul className="space-y-1.5">
-                      {svc.deliverables.map((item, dIdx) => (
-                        <li key={dIdx} className="flex items-start gap-2 text-xs text-brand-grey/90">
-                          <Check className="w-3.5 h-3.5 text-brand-yellow shrink-0 mt-0.5" />
-                          <span>{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+                <div className="relative z-10 flex flex-wrap items-center justify-between gap-3">
+                  <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#FFC107]">
+                    Discipline {activeService.number} / 07
+                  </span>
+                  <span className="px-3 py-1 rounded-full border border-white/10 bg-white/[0.03] font-mono text-[10px] uppercase tracking-wider text-[#D4D4D8]">
+                    {activeService.highlight}
+                  </span>
                 </div>
 
-                {/* Bottom Card CTA */}
-                <div className="pt-4 border-t border-white/10 flex items-center justify-between">
-                  <span className="text-[11px] font-semibold text-brand-grey uppercase tracking-wider">
-                    {svc.highlight}
-                  </span>
-                  
+                <div className="relative z-10 space-y-3">
+                  <h3 className="font-display font-bold text-2xl sm:text-4xl text-white tracking-tight leading-tight">
+                    {activeService.title}
+                  </h3>
+                  <p className="text-sm sm:text-base text-[#FFC107]/90 font-medium">
+                    {activeService.tagline}
+                  </p>
+                  <p className="text-sm sm:text-base text-[#9A9AA0] leading-relaxed pt-1">
+                    {activeService.description}
+                  </p>
+                </div>
+
+                <div className="relative z-10 pt-5 border-t border-white/[0.08]">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#7A7A82] mb-4">
+                    Key Deliverables
+                  </p>
+                  <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    {activeService.deliverables.map((item) => (
+                      <li key={item} className="flex items-start gap-2.5 text-sm text-[#D4D4D8]">
+                        <Check className="w-4 h-4 text-[#FFC107] shrink-0 mt-0.5" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="relative z-10 pt-4 flex flex-wrap items-center gap-3">
                   <button
-                    onClick={() => handleGetQuote(svc.title)}
-                    className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-charcoal text-brand-yellow font-display font-bold text-xs uppercase tracking-wider border border-brand-yellow/30 hover:bg-brand-yellow hover:text-brand-deepBlack active:scale-95 transition-all duration-200 shadow-sm"
+                    type="button"
+                    onClick={() => handleQuote(activeService.title)}
+                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#FFC107] text-[#060606] hover:bg-[#FFD033] font-display font-bold text-xs uppercase tracking-[0.14em] transition-colors"
                   >
-                    <span>Get a Quote</span>
-                    <ArrowRight className="w-3 h-3" />
+                    <span>Request Proposal</span>
+                    <ArrowUpRight className="w-4 h-4" />
                   </button>
                 </div>
-              </motion.article>
-            );
-          })}
-        </div>
-
-        {/* Bottom Banner */}
-        <div className="mt-16 text-center">
-          <div className="inline-flex flex-col sm:flex-row items-center gap-4 glass-panel px-6 py-4 rounded-2xl border border-white/10">
-            <div className="flex items-center gap-3">
-              <MessageSquare className="w-5 h-5 text-brand-yellow" />
-              <p className="text-xs sm:text-sm text-brand-warmWhite font-medium">
-                Need a multi-service package customized for your business in Tamil Nadu?
-              </p>
-            </div>
-            <a
-              href="#contact"
-              className="px-5 py-2 rounded-full bg-brand-yellow text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-brand-yellowHover transition-colors shrink-0"
-            >
-              Request Custom Proposal
-            </a>
+              </motion.div>
+            </AnimatePresence>
           </div>
         </div>
-
       </div>
     </section>
   );

@@ -1,75 +1,107 @@
 'use client';
 
 import React from 'react';
-import { motion } from 'framer-motion';
-import { ShieldCheck, Building2, MapPin, Sparkles, Handshake } from 'lucide-react';
-import { trustedClients } from '../data/clients';
+import { ShieldCheck } from 'lucide-react';
+import { trustedClients } from '@/data/clients';
+
+function getMonogram(name) {
+  const words = name.replace(/[^a-zA-Z0-9\s]/g, '').trim().split(/\s+/);
+  if (words.length >= 2) {
+    return (words[0][0] + words[1][0]).toUpperCase();
+  }
+  return name.slice(0, 2).toUpperCase();
+}
+
+function ClientLogoCard({ client, idx }) {
+  const isAmber = idx % 3 === 0;
+  return (
+    <div className="shrink-0 w-[235px] sm:w-[260px] mx-2.5 p-4 sm:p-5 rounded-2xl bg-[#0E0E0E] border border-white/[0.09] hover:border-[#FFC107]/50 transition-all duration-300 flex items-center gap-4 group select-none">
+      {/* Crisp Monogram Brand Logo Badge */}
+      <div
+        className={`w-12 h-12 rounded-xl flex items-center justify-center font-display font-bold text-sm tracking-wider shrink-0 transition-transform duration-300 group-hover:scale-105 ${
+          isAmber
+            ? 'bg-[#FFC107] text-[#060606]'
+            : 'bg-white text-[#060606]'
+        }`}
+      >
+        {getMonogram(client.name)}
+      </div>
+
+      {/* Brand Identity Details */}
+      <div className="min-w-0 text-left">
+        <h3 className="font-display font-bold text-sm text-white group-hover:text-[#FFC107] transition-colors truncate">
+          {client.name}
+        </h3>
+        <p className="text-[11px] text-[#9A9AA0] truncate mt-0.5">{client.industry}</p>
+        <p className="font-mono text-[9px] uppercase tracking-[0.16em] text-[#FFC107]/85 mt-1 truncate">
+          {client.region}
+        </p>
+      </div>
+    </div>
+  );
+}
 
 export default function Clients() {
+  const midpoint = Math.ceil(trustedClients.length / 2);
+  const rowOne = trustedClients.slice(0, midpoint);
+  const rowTwo = trustedClients.slice(midpoint);
+
+  const trackOne = [...rowOne, ...rowOne];
+  const trackTwo = [...rowTwo, ...rowTwo];
+
   return (
-    <section className="relative py-24 bg-brand-secondaryBlack border-y border-white/5 overflow-hidden">
-      {/* Background Subtle Ambience */}
-      <div className="absolute inset-0 bg-subtle-grid opacity-15 pointer-events-none" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[300px] bg-brand-yellow/5 rounded-full blur-[140px] pointer-events-none" />
-
+    <section
+      id="clients"
+      className="relative py-20 sm:py-24 bg-[#0A0A0A] border-y border-white/[0.08] overflow-hidden"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
-        {/* Section Heading */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-semibold uppercase tracking-widest font-display">
-            <Handshake className="w-3.5 h-3.5" />
-            <span>Proven Business Relationships</span>
+        {/* Heading */}
+        <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-14 space-y-3">
+          <div className="inline-flex items-center gap-3 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-[#FFC107]">
+            <span className="w-6 h-px bg-[#FFC107]" />
+            <span>Trusted Partnerships</span>
+            <span className="w-6 h-px bg-[#FFC107]" />
           </div>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-display font-black text-brand-warmWhite uppercase tracking-tight">
-            BRANDS THAT TRUST MR K
+          <h2 className="font-display font-bold text-2xl sm:text-4xl md:text-5xl text-white uppercase tracking-tight">
+            BRANDS THAT TRUST <span className="text-[#FFC107]">VIZCORE</span>
           </h2>
-          <p className="text-xs sm:text-sm text-brand-grey max-w-xl mx-auto leading-relaxed">
-            Proudly partnering with 20+ established enterprises, retail outlets, clinics, and service providers across Tiruchirappalli and Tamil Nadu.
+          <p className="text-xs sm:text-sm text-[#9A9AA0] max-w-lg mx-auto leading-relaxed">
+            Partnering with 20+ businesses across retail, healthcare, real estate, education, and B2B manufacturing.
           </p>
         </div>
+      </div>
 
-        {/* Client Logos & Badges Wall Grid */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 sm:gap-5">
-          {trustedClients.map((client, idx) => (
-            <motion.div
-              key={client.id}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-20px" }}
-              transition={{ duration: 0.4, delay: idx * 0.04 }}
-              className="glass-panel glass-panel-hover rounded-2xl p-4 sm:p-5 flex flex-col items-center justify-between text-center border border-white/10 group min-h-[140px] transition-all duration-300"
-            >
-              {/* Top Mini Icon */}
-              <div className="w-10 h-10 rounded-xl bg-brand-charcoal border border-white/5 flex items-center justify-center text-brand-yellow group-hover:border-brand-yellow/50 group-hover:scale-105 transition-all">
-                <Building2 className="w-4 h-4" />
-              </div>
+      {/* Full-Width Side-by-Side Auto-Scrolling Logo Tracks */}
+      <div className="relative space-y-4 sm:space-y-5">
+        {/* Left & Right Soft Edge Masks */}
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-12 sm:w-28 bg-gradient-to-r from-[#0A0A0A] to-transparent z-20" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-12 sm:w-28 bg-gradient-to-l from-[#0A0A0A] to-transparent z-20" />
 
-              {/* Client Title */}
-              <div className="py-2">
-                <h3 className="font-display font-bold text-xs sm:text-sm text-brand-warmWhite group-hover:text-brand-yellow transition-colors leading-snug">
-                  {client.name}
-                </h3>
-                <span className="text-[10px] text-brand-grey block mt-0.5">
-                  {client.industry}
-                </span>
-              </div>
-
-              {/* Region Tag */}
-              <span className="text-[9px] uppercase tracking-wider font-medium text-brand-yellow/80 px-2 py-0.5 rounded-full bg-brand-yellow/10 border border-brand-yellow/20">
-                {client.region}
-              </span>
-            </motion.div>
-          ))}
+        {/* Row 1: Right -> Left */}
+        <div className="overflow-hidden">
+          <div className="animate-marquee-smooth flex items-stretch">
+            {trackOne.map((client, idx) => (
+              <ClientLogoCard key={`r1-${client.id}-${idx}`} client={client} idx={idx} />
+            ))}
+          </div>
         </div>
 
-        {/* Authenticity Note */}
-        <div className="mt-12 text-center">
-          <p className="inline-flex items-center gap-2 text-xs text-brand-grey glass-panel px-4 py-2 rounded-full border border-white/5">
-            <ShieldCheck className="w-3.5 h-3.5 text-brand-yellow" />
-            <span>Actual company relationships managed with utmost confidentiality & commercial integrity.</span>
-          </p>
+        {/* Row 2: Left -> Right */}
+        <div className="overflow-hidden">
+          <div className="animate-marquee-reverse flex items-stretch">
+            {trackTwo.map((client, idx) => (
+              <ClientLogoCard key={`r2-${client.id}-${idx}`} client={client} idx={idx + 1} />
+            ))}
+          </div>
         </div>
+      </div>
 
+      {/* Subtle Trust Footnote */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 text-center">
+        <p className="inline-flex items-center gap-2 text-[11px] font-mono text-[#8A8A92] px-4 py-2 rounded-full border border-white/[0.07] bg-white/[0.02]">
+          <ShieldCheck className="w-3.5 h-3.5 text-[#FFC107] shrink-0" />
+          <span>Hover any track to pause · Real client partnerships across Tamil Nadu</span>
+        </p>
       </div>
     </section>
   );

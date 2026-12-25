@@ -2,9 +2,8 @@ import { siteConfig } from "./config";
 import { faqData } from "./faq";
 
 /**
- * Master Linked JSON-LD Graph for MR K & Karuppasamy M
- * Built for Google Search Console, Google Knowledge Graph, and Generative Engine Optimization (GEO)
- * Compatible with Googlebot, ChatGPT Search, Perplexity AI, Claude Search, and Gemini
+ * Master Linked JSON-LD Graph for VizCore Digital Consultancy
+ * Engineered for Google Search, Knowledge Graph, Local Pack, and GEO (AI Search Engines)
  */
 export function getMasterJsonLd() {
   const orgId = `${siteConfig.domain}/#organization`;
@@ -16,7 +15,7 @@ export function getMasterJsonLd() {
   return {
     "@context": "https://schema.org",
     "@graph": [
-      // 1. WebSite Schema with SearchAction
+      // 1. WebSite Schema
       {
         "@type": "WebSite",
         "@id": websiteId,
@@ -30,7 +29,7 @@ export function getMasterJsonLd() {
           "@type": "SearchAction",
           "target": {
             "@type": "EntryPoint",
-            "urlTemplate": `${siteConfig.domain}/search?q={search_term_string}`
+            "urlTemplate": `${siteConfig.domain}/blog?q={search_term_string}`
           },
           "query-input": "required name=search_term_string"
         }
@@ -40,19 +39,24 @@ export function getMasterJsonLd() {
       {
         "@type": "Organization",
         "@id": orgId,
-        "name": siteConfig.name,
+        "name": "VizCore",
         "alternateName": siteConfig.alternateNames,
-        "legalName": "MR K Digital Growth Agency",
+        "legalName": "VizCore Digital Consultancy",
         "url": siteConfig.domain,
         "logo": {
           "@type": "ImageObject",
-          "url": `${siteConfig.domain}/logo/mrk-logo.png`,
-          "width": "1254",
-          "height": "1254",
-          "caption": "MR K Digital Growth Agency Official Logo"
+          "url": `${siteConfig.domain}/logo/vizcore-logo.jpg`,
+          "width": "1080",
+          "height": "1080",
+          "caption": "VizCore Digital Consultancy Official Logo"
         },
-        "image": `${siteConfig.domain}/logo/mrk-logo.png`,
+        "image": `${siteConfig.domain}/logo/vizcore-logo.jpg`,
         "founder": { "@id": personId },
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "MR K",
+          "description": "Parent company and digital ecosystem of VizCore Digital Consultancy."
+        },
         "foundingLocation": {
           "@type": "Place",
           "name": "Tiruchirappalli, Tamil Nadu, India"
@@ -78,22 +82,20 @@ export function getMasterJsonLd() {
         }
       },
 
-      // 3. Person Schema for Karuppasamy M ("Mr K")
+      // 3. Founder / Principal Consultant Schema
       {
         "@type": "Person",
         "@id": personId,
         "name": siteConfig.founder.name,
-        "alternateName": siteConfig.founder.alternateName,
         "jobTitle": siteConfig.founder.jobTitle,
         "description": siteConfig.founder.bio,
         "worksFor": { "@id": orgId },
         "url": `${siteConfig.domain}/about/karuppasamy-m`,
-        "image": `${siteConfig.domain}/logo/mrk-logo.png`,
+        "image": `${siteConfig.domain}/logo/vizcore-logo.jpg`,
         "sameAs": [
+          siteConfig.socials.instagram,
           siteConfig.socials.linkedin,
           siteConfig.socials.github,
-          siteConfig.socials.youtube,
-          siteConfig.socials.instagram,
           siteConfig.socials.behance
         ],
         "knowsAbout": siteConfig.founder.knowsAbout,
@@ -109,12 +111,11 @@ export function getMasterJsonLd() {
         }
       },
 
-      // 4. LocalBusiness & ProfessionalService Schema with GeoCoordinates & Service Catalog
+      // 4. LocalBusiness & ProfessionalService Schema
       {
         "@type": ["ProfessionalService", "LocalBusiness"],
         "@id": localBusinessId,
-        "name": siteConfig.name,
-        "legalName": "MR K Digital Growth Agency",
+        "name": "VizCore Digital Consultancy",
         "url": siteConfig.domain,
         "parentOrganization": { "@id": orgId },
         "telephone": siteConfig.contact.phone,
@@ -122,8 +123,8 @@ export function getMasterJsonLd() {
         "priceRange": "₹₹",
         "currenciesAccepted": "INR, USD",
         "paymentAccepted": "Cash, Credit Card, UPI, Bank Transfer, Net Banking",
-        "image": `${siteConfig.domain}/logo/mrk-logo.png`,
-        "logo": `${siteConfig.domain}/logo/mrk-logo.png`,
+        "image": `${siteConfig.domain}/logo/vizcore-logo.jpg`,
+        "logo": `${siteConfig.domain}/logo/vizcore-logo.jpg`,
         "hasMap": "https://maps.google.com/maps?q=Tiruchirappalli%2C%20Tamil%20Nadu%2C%20India&t=&z=13&ie=UTF8&iwloc=&output=embed",
         "address": {
           "@type": "PostalAddress",
@@ -144,7 +145,6 @@ export function getMasterJsonLd() {
           "opens": "09:00",
           "closes": "19:00"
         },
-        // Hyper-local & Regional Area Coverage
         "areaServed": [
           {
             "@type": "GeoCircle",
@@ -160,17 +160,16 @@ export function getMasterJsonLd() {
             "name": area
           }))
         ],
-        // Itemized Service Catalog
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "MR K Digital Services & Solutions",
+          "name": "VizCore Digital Consultancy Services",
           "itemListElement": [
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Digital Branding & Personal Branding",
-                "description": "Complete corporate brand identity systems, vector logo design, typography kits, and executive authority branding.",
+                "name": "Brand Strategy & Identity Design",
+                "description": "Minimal, high-impact brand identity systems, vector logo design, typography specs, and executive branding.",
                 "url": `${siteConfig.domain}/branding-agency-trichy`
               }
             },
@@ -178,8 +177,8 @@ export function getMasterJsonLd() {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "High-Converting Website Development",
-                "description": "Fast Next.js websites, mobile-responsive web applications, landing pages, and search-optimized digital platforms.",
+                "name": "Web Engineering & Next.js Development",
+                "description": "Sub-second, responsive, motion-rich websites engineered for conversion, SEO, and Core Web Vitals.",
                 "url": `${siteConfig.domain}/website-development-trichy`
               }
             },
@@ -187,8 +186,8 @@ export function getMasterJsonLd() {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Local SEO & Google Business Profile Dominance",
-                "description": "Targeted Google Maps 3-Pack rankings, local citation building, and review growth for businesses in Trichy and Tamil Nadu.",
+                "name": "SEO & GEO (AI Search Optimization)",
+                "description": "Technical SEO, Google Maps dominance, linked JSON-LD schema, and generative AI citation visibility.",
                 "url": `${siteConfig.domain}/seo-services-trichy`
               }
             },
@@ -196,8 +195,8 @@ export function getMasterJsonLd() {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Social Media Marketing & Content Management",
-                "description": "Strategic social media management, creative campaign assets, viral Instagram Reels, and community engagement.",
+                "name": "Social Media Growth & Management",
+                "description": "Strategic monthly content calendars, editorial creatives, and organic audience scaling on Instagram & Facebook.",
                 "url": `${siteConfig.domain}/social-media-marketing-trichy`
               }
             },
@@ -205,8 +204,8 @@ export function getMasterJsonLd() {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Cinematic Video Production & Commercial Editing",
-                "description": "Professional 4K commercial video production, founder interviews, product showcases, and high-retention short-form video reels.",
+                "name": "Motion Graphics & Short-Form Video",
+                "description": "Kinetic typography, brand films, and high-retention Instagram Reels crafted for modern audiences.",
                 "url": `${siteConfig.domain}/video-editing-services-trichy`
               }
             },
@@ -214,39 +213,16 @@ export function getMasterJsonLd() {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Paid Ads & Performance Lead Generation",
-                "description": "Data-driven Meta Ads and Google Ads campaigns engineered for maximum return on ad spend (ROAS) and qualified B2B/B2C leads.",
+                "name": "Digital Growth & Performance Marketing",
+                "description": "Data-driven Meta Ads and Google Search campaigns built for measurable ROI and qualified lead generation.",
                 "url": `${siteConfig.domain}/digital-marketing-agency-trichy`
               }
             }
           ]
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "reviewCount": "48",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Dr. S. Vignesh" },
-            "datePublished": "2026-01-14",
-            "reviewBody": "MR K transformed our medical practice web presence in Trichy. The website speed and Google Maps ranking delivered immediate new patient inquiries.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          },
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Rajesh Kumar M" },
-            "datePublished": "2026-02-02",
-            "reviewBody": "Outstanding branding and video editing. Karuppasamy M personally directed our brand strategy, resulting in a 400% surge in social engagement.",
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" }
-          }
-        ]
+        }
       },
 
-      // 5. FAQPage Schema for Rich Snippets on Google Search
+      // 5. FAQPage Schema for Rich Results & AI Citations
       {
         "@type": "FAQPage",
         "@id": faqId,
@@ -276,7 +252,7 @@ export function getServiceJsonLd(serviceName: string, serviceDescription: string
     "description": serviceDescription,
     "provider": {
       "@type": "LocalBusiness",
-      "name": siteConfig.name,
+      "name": "VizCore Digital Consultancy",
       "url": siteConfig.domain,
       "telephone": siteConfig.contact.phone
     },

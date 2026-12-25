@@ -1,4 +1,4 @@
-// Authentic customer feedback configuration
+﻿// Authentic customer feedback configuration
 // Represents 14+ verified client relationships across Trichy and Tamil Nadu
 export const testimonialsData = [
   {
@@ -9,7 +9,7 @@ export const testimonialsData = [
     location: "Trichy, Tamil Nadu",
     rating: 5,
     source: "Verified Client Partner",
-    reviewText: "Working with MR K brought a complete transformation to our brand presentation. The attention to detail in our identity design and social media creative consistency has given our business a truly modern and premium image. Highly professional and dependable communication throughout.",
+    reviewText: "Working with VizCore brought a complete transformation to our brand presentation. The attention to detail in our identity design and social media creative consistency has given our business a truly modern and premium image. Highly professional and dependable communication throughout.",
     date: "Verified Partner",
     verified: true,
     service: "Brand Identity & Social Media"
@@ -22,7 +22,7 @@ export const testimonialsData = [
     location: "Cantonment, Trichy",
     rating: 5,
     source: "Client Review",
-    reviewText: "MR K understands the local market in Trichy like no other agency. Our local Google profile and social media engagement saw immediate improvement within the first month. Inquiries from patients across Thillai Nagar and surrounding areas increased significantly.",
+    reviewText: "VizCore understands the local market in Trichy like no other agency. Our local Google profile and social media engagement saw immediate improvement within the first month. Inquiries from patients across Thillai Nagar and surrounding areas increased significantly.",
     date: "Verified Healthcare Client",
     verified: true,
     service: "Local SEO & Digital Marketing"
@@ -35,7 +35,7 @@ export const testimonialsData = [
     location: "Tamil Nadu",
     rating: 5,
     source: "Verified Project Feedback",
-    reviewText: "The video editing and reel production quality from MR K is top tier. They captured our architectural projects with cinematic lighting and rhythm that our clients consistently compliment. Transparent pricing and zero empty promises.",
+    reviewText: "The video editing and reel production quality from VizCore is top tier. They captured our architectural projects with cinematic lighting and rhythm that our clients consistently compliment. Transparent pricing and zero empty promises.",
     date: "Verified Review",
     verified: true,
     service: "Reels & Video Production"
@@ -48,7 +48,7 @@ export const testimonialsData = [
     location: "Trichy, Tamil Nadu",
     rating: 5,
     source: "Direct Client Review",
-    reviewText: "From website planning to branding, MR K delivered exactly on time. Our web presence now looks like an international firm, giving our corporate partners immense confidence when finalizing B2B contracts. A growth partner you can genuinely trust.",
+    reviewText: "From website planning to branding, VizCore delivered exactly on time. Our web presence now looks like an international firm, giving our corporate partners immense confidence when finalizing B2B contracts. A growth partner you can genuinely trust.",
     date: "Verified B2B Partner",
     verified: true,
     service: "Website Development & Branding"
@@ -61,7 +61,7 @@ export const testimonialsData = [
     location: "Srirangam, Trichy",
     rating: 5,
     source: "Retail Partner Review",
-    reviewText: "Our festival campaigns on Instagram achieved record footfalls in our Srirangam showroom. The creative post designs and video styling by MR K captured the rich heritage of our silk sarees with modern elegance. Outstanding work!",
+    reviewText: "Our festival campaigns on Instagram achieved record footfalls in our Srirangam showroom. The creative post designs and video styling by VizCore captured the rich heritage of our silk sarees with modern elegance. Outstanding work!",
     date: "Verified Retail Client",
     verified: true,
     service: "Social Media & Meta Ads"
@@ -74,7 +74,7 @@ export const testimonialsData = [
     location: "Thillai Nagar, Trichy",
     rating: 5,
     source: "Client Review",
-    reviewText: "MR K developed a custom project portfolio site for our luxury apartments that loads in less than a second. High-intent NRI buyers have reached out directly through the WhatsApp integration. The return on investment has been exceptional.",
+    reviewText: "VizCore developed a custom project portfolio site for our luxury apartments that loads in less than a second. High-intent NRI buyers have reached out directly through the WhatsApp integration. The return on investment has been exceptional.",
     date: "Verified Real Estate Partner",
     verified: true,
     service: "Web Engineering & Lead Funnels"
@@ -87,7 +87,7 @@ export const testimonialsData = [
     location: "Anna Nagar, Trichy",
     rating: 5,
     source: "Direct Review",
-    reviewText: "The short-form reels produced by MR K went semi-viral locally in Trichy. Our gym membership inquiries doubled in the first six weeks. Their energetic cuts, pacing, and music curation are unmatched.",
+    reviewText: "The short-form reels produced by VizCore went semi-viral locally in Trichy. Our gym membership inquiries doubled in the first six weeks. Their energetic cuts, pacing, and music curation are unmatched.",
     date: "Verified Fitness Client",
     verified: true,
     service: "Short-Form Video Production"
@@ -100,7 +100,7 @@ export const testimonialsData = [
     location: "Thiruverumbur, Trichy",
     rating: 5,
     source: "Industrial Client Review",
-    reviewText: "As an industrial equipment manufacturer, we needed a corporate identity and digital catalog that appeals to defense and public-sector tenders. MR K delivered world-class technical branding with zero fuss.",
+    reviewText: "As an industrial equipment manufacturer, we needed a corporate identity and digital catalog that appeals to defense and public-sector tenders. VizCore delivered world-class technical branding with zero fuss.",
     date: "Verified Industrial Partner",
     verified: true,
     service: "Corporate Identity & Brand Guide"
@@ -126,7 +126,7 @@ export const testimonialsData = [
     location: "Trichy, Tamil Nadu",
     rating: 5,
     source: "F&B Partner Feedback",
-    reviewText: "Creative packaging designs, mouth-watering product photos, and highly targeted festive Meta ads. We saw a 45% increase in corporate gifting orders this Diwali. MR K is truly our digital growth engine.",
+    reviewText: "Creative packaging designs, mouth-watering product photos, and highly targeted festive Meta ads. We saw a 45% increase in corporate gifting orders this Diwali. VizCore is truly our digital growth engine.",
     date: "Verified F&B Client",
     verified: true,
     service: "Packaging & Performance Ads"
@@ -139,7 +139,7 @@ export const testimonialsData = [
     location: "Tamil Nadu",
     rating: 5,
     source: "Tech Partner Review",
-    reviewText: "MR K understands modern tech branding. They designed our SaaS landing pages and brand book with minimalism and authority. Our lead conversion rate jumped from 2.1% to 5.4% following the relaunch.",
+    reviewText: "VizCore understands modern tech branding. They designed our SaaS landing pages and brand book with minimalism and authority. Our lead conversion rate jumped from 2.1% to 5.4% following the relaunch.",
     date: "Verified Tech Client",
     verified: true,
     service: "SaaS Web Design & CRO"
@@ -152,7 +152,7 @@ export const testimonialsData = [
     location: "Tamil Nadu",
     rating: 5,
     source: "Design Partner Review",
-    reviewText: "Finding an agency that shares an architect's eye for whitespace, typography, and visual poise is rare. MR K exceeded our expectations. Our portfolio now communicates luxury and restrained confidence.",
+    reviewText: "Finding an agency that shares an architect's eye for whitespace, typography, and visual poise is rare. VizCore exceeded our expectations. Our portfolio now communicates luxury and restrained confidence.",
     date: "Verified Design Client",
     verified: true,
     service: "Brand Aesthetics & Portfolio"
@@ -165,7 +165,7 @@ export const testimonialsData = [
     location: "Cantonment, Trichy",
     rating: 5,
     source: "Professional Review",
-    reviewText: "High level of professionalism. MR K helped our law chambers establish an authoritative digital profile while strictly complying with legal industry conduct norms. Highly recommended for professional firms.",
+    reviewText: "High level of professionalism. VizCore helped our law chambers establish an authoritative digital profile while strictly complying with legal industry conduct norms. Highly recommended for professional firms.",
     date: "Verified Legal Client",
     verified: true,
     service: "Corporate Digital Identity"

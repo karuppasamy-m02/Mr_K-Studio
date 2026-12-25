@@ -6,63 +6,63 @@ export interface FAQItem {
 
 export const faqData: FAQItem[] = [
   {
-    question: "Who is Karuppasamy M and what is MR K Agency?",
-    answer: "Karuppasamy M, widely known as Mr K, is a digital growth strategist, brand architect, and founder of MR K Agency headquartered in Tiruchirappalli (Trichy), Tamil Nadu. The agency partners with business owners to build high-converting websites, commanding brand identities, and performance-driven digital marketing engines.",
-    category: "About & Founder"
+    question: "What is VizCore Digital Consultancy?",
+    answer:
+      "VizCore is a modern digital consultancy headquartered in Tiruchirappalli (Trichy), Tamil Nadu, India, founded by Karuppasamy M. We advise and execute across brand identity, high-speed Next.js web engineering, SEO & GEO (AI Search Optimization), performance marketing, and motion media for ambitious businesses.",
+    category: "About"
   },
   {
-    question: "How does MR K help businesses in Trichy and Tamil Nadu grow?",
-    answer: "We provide end-to-end 360° digital solutions: custom Next.js website engineering, Google Business Profile local SEO ranking, high-retention Instagram Reels video production, Meta/Google ad lead funnels, and corporate brand identity design tailored to regional and national markets.",
+    question: "What digital consultancy services does VizCore offer?",
+    answer:
+      "VizCore delivers 7 core capabilities: 01. Brand Strategy & Visual Identity; 02. Social Media Management (@the.vizcore style creative systems); 03. Motion Graphics & Short-Form Video Production; 04. Next.js Website Development & E-Commerce; 05. Paid Ads & Performance Marketing (Meta & Google); 06. Local SEO, Technical SEO & GEO (ChatGPT, Gemini, Perplexity visibility); and 07. AI & WhatsApp Business Automation.",
     category: "Services"
   },
   {
-    question: "How much does website development cost in Tiruchirappalli (Trichy)?",
-    answer: "At MR K, single-page campaign landing pages start at ₹4,999, multi-page professional business websites start at ₹8,999, and custom full-stack web applications with advanced SEO and sub-second load times start at ₹18,999. E-commerce platforms start at ₹29,999.",
+    question: "How does VizCore approach SEO and GEO (Generative Engine Optimization)?",
+    answer:
+      "Every VizCore website is built with server-rendered semantic HTML, linked JSON-LD structured data (Organization, LocalBusiness, Service, FAQPage, BreadcrumbList), verified Google Business Profile optimization, and AI-readable llms.txt manifests. This ensures your business ranks on Google Search and is accurately cited by AI answer engines like ChatGPT, Gemini, Claude, and Perplexity.",
+    category: "SEO & GEO"
+  },
+  {
+    question: "How much does website development cost at VizCore in Trichy?",
+    answer:
+      "High-converting single-page landing pages start at ₹4,999, multi-page business websites start at ₹8,999, bespoke interactive websites with motion graphics and full SEO/GEO schema start at ₹18,999, and full e-commerce storefronts start at ₹29,999.",
     category: "Pricing"
   },
   {
-    question: "What monthly digital marketing packages do you offer?",
-    answer: "We offer three transparent monthly retainers: Starter Presence at ₹3,999/month (8 designs, 4 reels, captions, management), Business Growth at ₹7,999/month (12 designs, 8 reels, GMB management, calendar), and Premium Brand Growth at ₹14,999/month (16 designs, 12 reels, lead generation ad management). Custom enterprise scopes are also available.",
+    question: "What monthly digital growth retainers does VizCore offer?",
+    answer:
+      "VizCore offers three transparent monthly retainers: Starter Presence at ₹3,999/month (8 creatives, 4 reels, captions, management), Business Growth at ₹7,999/month (12 creatives, 8 reels, Google Business Profile optimization, content calendar), and Premium Brand Growth at ₹14,999/month (16 creatives, 12 motion reels, lead generation ad management).",
     category: "Pricing"
   },
   {
-    question: "Why should we work with MR K instead of a large metropolitan agency?",
-    answer: "Unlike large agencies where your brand is passed down to junior interns, at MR K you receive direct founder-led strategic attention from Karuppasamy M. We combine international design aesthetics with deep local market understanding of consumer psychology in Trichy and Tamil Nadu.",
-    category: "Value Proposition"
+    question: "Why work with VizCore instead of a traditional marketing agency?",
+    answer:
+      "Traditional agencies sell templates and delegate accounts to junior handlers. VizCore operates as a focused digital consultancy: principal-led strategy, Swiss-minimal editorial craft, engineered web performance, and measurable commercial outcomes with full transparency.",
+    category: "Value"
   },
   {
-    question: "How long does it take to build and launch a business website?",
-    answer: "Standard high-converting landing pages are delivered within 3 to 5 business days. Complete multi-page business websites typically launch in 7 to 10 days, while custom web applications or e-commerce platforms take 14 to 25 days depending on complexity.",
-    category: "Turnaround"
+    question: "How long does it take to launch a VizCore website?",
+    answer:
+      "Single-page campaign landing pages typically launch in 3 to 5 business days. Multi-page business websites take 7 to 10 business days, and custom interactive web platforms or e-commerce builds take 12 to 21 business days.",
+    category: "Timeline"
   },
   {
-    question: "Do you offer on-site commercial video shoots and photography in Trichy?",
-    answer: "Yes. In addition to digital graphic design and remote video editing, our creative crew conducts on-site 4K video shoots, founder interviews, and drone footage across Tiruchirappalli, Thillai Nagar, Cantonment, Srirangam, and neighboring districts in Tamil Nadu.",
-    category: "Video Production"
+    question: "Where is VizCore located and which regions do you serve?",
+    answer:
+      "VizCore is headquartered on Thillai Nagar Main Road, Tiruchirappalli (Trichy), Tamil Nadu 620018, India. We serve clients across Trichy, Srirangam, Thillai Nagar, Thanjavur, Karur, Madurai, Coimbatore, Chennai, all of India, and global remote clients.",
+    category: "Location"
   },
   {
-    question: "How does local SEO help my Trichy business get more phone calls and visits?",
-    answer: "When potential customers search for 'best clinic in Trichy', 'interior designer in Thillai Nagar', or 'builders in Trichy', local SEO ensures your business appears in the Google Local 3-Pack and Google Maps, driving high-intent phone calls, WhatsApp messages, and showroom visits.",
-    category: "Local SEO"
+    question: "Does VizCore produce motion graphics and Instagram Reels?",
+    answer:
+      "Yes. Our creative unit designs kinetic typography, brand motion systems, high-retention Instagram Reels, product launch films, and paid ad creatives. Follow our latest visual work on Instagram at @the.vizcore.",
+    category: "Motion"
   },
   {
-    question: "Are your websites built for Google Core Web Vitals and AI search engines (GEO)?",
-    answer: "Yes. Every website we build utilizes modern server-rendered Next.js with semantic HTML, image optimization, and linked JSON-LD schema markup. This ensures your content is indexable by Google crawlers and citeable by AI engines like ChatGPT, Gemini, and Perplexity.",
-    category: "Technical SEO"
-  },
-  {
-    question: "How does the onboarding and project kick-off process work?",
-    answer: "After an initial strategy discussion via WhatsApp (+91 8270374293) or in-person consultation in Trichy, we deliver a clear scope proposal with defined milestones. Once approved, creative sprint and development kick off within 24 hours.",
-    category: "Onboarding"
-  },
-  {
-    question: "Do you provide revisions and post-launch maintenance support?",
-    answer: "Yes. All creative and web development packages include clearly structured revision cycles to ensure uncompromising visual standards, along with complimentary post-launch technical support and performance monitoring.",
-    category: "Support"
-  },
-  {
-    question: "How do I get started with a consultation for my company?",
-    answer: "You can submit an inquiry through our website form, email contact@mrkagency.com, or send a direct message on WhatsApp to +91 8270374293. Karuppasamy M will personally review your business goals and respond within 2 hours.",
-    category: "Consultation"
+    question: "How can I start a consultation with VizCore?",
+    answer:
+      "You can book a discovery consultation directly through our contact form, message us on WhatsApp at +91 8270374293, email hello@vizcore.in, or DM us on Instagram at @the.vizcore. We respond within 24 business hours.",
+    category: "Contact"
   }
 ];

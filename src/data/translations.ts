@@ -1,11 +1,11 @@
-export type Language = 'en' | 'ta';
+﻿export type Language = 'en' | 'ta';
 
 export const translations = {
   en: {
     nav: {
       home: "Home",
       about: "About",
-      founder: "Karuppasamy M (Mr K)",
+      founder: "Karuppasamy M",
       services: "Services",
       work: "Portfolio",
       pricing: "Pricing",
@@ -29,7 +29,7 @@ export const translations = {
     },
     founder: {
       eyebrow: "FOUNDER & BRAND ARCHITECT",
-      name: "Karuppasamy M (Mr K)",
+      name: "Karuppasamy M",
       title: "Founder & Digital Marketing Strategist",
       quote: "We don't make generic marketing noise. We build memorable identities and digital growth engines that earn respect and real business revenue.",
       location: "Tiruchirappalli, Tamil Nadu, India"
@@ -44,7 +44,7 @@ export const translations = {
     nav: {
       home: "முகப்பு",
       about: "எங்களை பற்றி",
-      founder: "கருப்பசாமி M (Mr K)",
+      founder: "கருப்பசாமி M ",
       services: "சேவைகள்",
       work: "படைப்புகள்",
       pricing: "விலைப்பட்டியல்",
@@ -68,7 +68,7 @@ export const translations = {
     },
     founder: {
       eyebrow: "நிறுவனர் மற்றும் பிராண்ட் வியூக நிபுணர்",
-      name: "கருப்பசாமி M (Mr K)",
+      name: "கருப்பசாமி M ",
       title: "நிறுவனர் மற்றும் முன்னணி டிஜிட்டல் மார்க்கெட்டர்",
       quote: "வெறும் விளம்பரம் செய்வதை விட, வாடிக்கையாளர்களின் மனதில் என்றும் நிலைத்து நிற்கும் பிராண்டுகளை உருவாக்குவதே எங்களின் நோக்கம்.",
       location: "திருச்சிராப்பள்ளி, தமிழ்நாடு, இந்தியா"

@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Metadata } from 'next';
 import LocalLandingPage from '@/components/LocalLandingPage';
 import { localPagesData } from '@/data/landing-pages-data';
@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   title: data?.metaTitle,
   description: data?.metaDescription,
   alternates: {
-    canonical: `https://mrkagency.com/${slug}`,
+    canonical: `https://mrk-pearl.vercel.app/${slug}`,
   },
   openGraph: {
     title: data?.metaTitle,
     description: data?.metaDescription,
-    url: `https://mrkagency.com/${slug}`,
+    url: `https://mrk-pearl.vercel.app/${slug}`,
   },
 };
 

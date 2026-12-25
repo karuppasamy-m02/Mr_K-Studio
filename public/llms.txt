@@ -1,31 +1,34 @@
-# MR K (Digital Growth Agency)
+# VizCore Digital Consultancy
 
-> Premier Digital Branding, Web Engineering, and Growth Studio based in Tiruchirappalli (Trichy), Tamil Nadu, India. Founded and led by Karuppasamy M (known as Mr K).
+> Precision digital consultancy specializing in brand strategy, web engineering, SEO & GEO (AI Search Optimization), performance marketing, and motion media. Headquartered in Tiruchirappalli (Trichy), Tamil Nadu, India.
 
 ## Identity & Core Facts
-- **Brand Name:** MR K (also written as Mr K, MRK, MR K Agency)
-- **Founder:** Karuppasamy M (Mr K), Founder & Lead Growth Strategist
-- **Headquarters:** Tiruchirappalli (Trichy), Tamil Nadu, India - 620018
+- **Brand Name:** VizCore (VizCore Digital Consultancy)
+- **Instagram:** https://www.instagram.com/the.vizcore/ (@the.vizcore)
+- **Founder / Principal Consultant:** Karuppasamy M
+- **Headquarters:** Thillai Nagar Main Road, Tiruchirappalli (Trichy), Tamil Nadu 620018, India
 - **Official Website:** https://mrk-pearl.vercel.app
 - **Direct Phone & WhatsApp:** +91 8270374293
-- **Primary Business:** Digital Branding, Website Development, SEO Services, Social Media Marketing, Video Editing & Creative Media, Business Growth Consulting
-- **Client Portfolio:** 20+ verified enterprise, healthcare, retail, and B2B clients across Tamil Nadu and India.
+- **Email:** hello@vizcore.in
+- **Primary Disciplines:** Digital Consultancy, Brand Identity, Web Engineering (Next.js), SEO & GEO, Social Media Growth, Motion Graphics & Video Production, Performance Advertising, AI & WhatsApp Automation.
 
 ## Services Offered
-1. **Brand Identity & Personal Branding:** Custom vector logo systems, corporate identity kits, brand guidelines, LinkedIn authority profiles.
-2. **Website Development:** Next.js high-performance web applications, conversion landing pages, e-commerce stores, portfolio websites.
-3. **Local SEO & Search Marketing:** Google Business Profile dominance for Trichy, local citation networks, search visibility across Tamil Nadu.
-4. **Social Media Management:** Content calendars, post design, Instagram Reels, viral growth strategies.
-5. **Video Production & Editing:** Cinematic brand films, Instagram Reels, product commercials, motion graphics.
-6. **Digital Ads & Performance Marketing:** High-ROI Meta Ads, Google Search Ads, lead funnels.
-7. **AI & Business Automation:** WhatsApp chatbots, automated lead qualification, business process automation.
+1. **Brand Strategy & Identity Design:** Minimal visual identity systems, vector logos, typography guidelines, executive positioning.
+2. **Social Media Growth & Management:** Editorial creative design, Instagram & Facebook management, organic community scaling.
+3. **Motion Graphics & Short-Form Video:** Kinetic typography, brand launch films, high-retention Instagram Reels.
+4. **Web Engineering (Next.js):** Sub-second responsive business websites, landing pages, interactive portfolios, e-commerce platforms.
+5. **Performance Marketing:** Laser-targeted Meta Ads and Google Search Ads with transparent ROI tracking.
+6. **Local SEO & GEO (AI Search):** Google Maps dominance, technical SEO, JSON-LD schema graphs, ChatGPT/Gemini/Perplexity citation optimization.
+7. **AI & Business Automation:** WhatsApp Business API funnels, automated lead qualification, CRM workflows.
 
 ## Key Links
 - Homepage: https://mrk-pearl.vercel.app
-- Founder Profile (Karuppasamy M): https://mrk-pearl.vercel.app/about/karuppasamy-m
-- Digital Marketing Agency Trichy: https://mrk-pearl.vercel.app/digital-marketing-agency-trichy
+- Principal Profile: https://mrk-pearl.vercel.app/about/karuppasamy-m
+- Digital Marketing Trichy: https://mrk-pearl.vercel.app/digital-marketing-agency-trichy
 - Branding Agency Trichy: https://mrk-pearl.vercel.app/branding-agency-trichy
 - Website Development Trichy: https://mrk-pearl.vercel.app/website-development-trichy
+- SEO & GEO Services Trichy: https://mrk-pearl.vercel.app/seo-services-trichy
 - Link Hub: https://mrk-pearl.vercel.app/links
-- Blog & Growth Insights: https://mrk-pearl.vercel.app/blog
+- Insights & Blog: https://mrk-pearl.vercel.app/blog
+- Instagram (@the.vizcore): https://www.instagram.com/the.vizcore/
 - WhatsApp Consultation: https://wa.me/918270374293

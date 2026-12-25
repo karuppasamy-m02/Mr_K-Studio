@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import Link from 'next/link';
 import { 
   CheckCircle2, 
@@ -64,14 +64,14 @@ export default function LocalLandingPage({ data }: { data: LocalPageProps }) {
         
         {/* Breadcrumb */}
         <nav aria-label="Breadcrumb" className="text-xs font-mono text-brand-grey flex items-center gap-2">
-          <Link href="/" className="hover:text-brand-yellow">Home</Link>
+          <Link href="/" className="hover:text-brand-amber">Home</Link>
           <span>/</span>
-          <span className="text-brand-yellow truncate">{data.h1}</span>
+          <span className="text-brand-amber truncate">{data.h1}</span>
         </nav>
 
         {/* Hero Section */}
         <header className="bg-[#0E0E0E] border border-white/10 rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-mono uppercase tracking-widest font-bold mb-4">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-amber/10 border border-brand-amber/30 text-brand-amber text-xs font-mono uppercase tracking-widest font-bold mb-4">
             <Sparkles className="w-3.5 h-3.5" />
             <span>{data.eyebrow}</span>
           </div>
@@ -80,9 +80,9 @@ export default function LocalLandingPage({ data }: { data: LocalPageProps }) {
             {data.h1}
           </h1>
 
-          <p className="text-xs sm:text-sm font-mono text-brand-yellow flex items-center gap-2 mb-6">
+          <p className="text-xs sm:text-sm font-mono text-brand-amber flex items-center gap-2 mb-6">
             <MapPin className="w-4 h-4 shrink-0" />
-            <span>Serving {data.primaryLocation} & Tamil Nadu · Led by Karuppasamy M (Mr K)</span>
+            <span>Serving {data.primaryLocation} & Tamil Nadu · Led by Karuppasamy M</span>
           </p>
 
           <p className="text-sm sm:text-base text-brand-grey leading-relaxed max-w-3xl mb-8">
@@ -94,7 +94,7 @@ export default function LocalLandingPage({ data }: { data: LocalPageProps }) {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-8 py-4 bg-brand-yellow text-brand-deepBlack font-display font-bold text-xs uppercase tracking-[0.16em] hover:bg-[#F2CA2C] transition-all flex items-center justify-center gap-2 shadow-lg"
+              className="px-8 py-4 bg-brand-amber text-brand-deepBlack font-display font-bold text-xs uppercase tracking-[0.16em] hover:bg-[#F2CA2C] transition-all flex items-center justify-center gap-2 shadow-lg"
             >
               <span>Get Free Strategy Consultation</span>
               <ArrowRight className="w-4 h-4" />
@@ -102,7 +102,7 @@ export default function LocalLandingPage({ data }: { data: LocalPageProps }) {
 
             <a
               href={`tel:${siteConfig.contact.phone}`}
-              className="px-8 py-4 border border-white/20 text-brand-warmWhite font-display font-semibold text-xs uppercase tracking-[0.16em] hover:border-brand-yellow hover:text-brand-yellow transition-all flex items-center justify-center gap-2"
+              className="px-8 py-4 border border-white/20 text-brand-warmWhite font-display font-semibold text-xs uppercase tracking-[0.16em] hover:border-brand-amber hover:text-brand-amber transition-all flex items-center justify-center gap-2"
             >
               <span>Call +91 8270374293</span>
             </a>
@@ -138,7 +138,7 @@ export default function LocalLandingPage({ data }: { data: LocalPageProps }) {
               {data.serviceOfferings.map((svc, idx) => (
                 <div key={idx} className="p-5 rounded-2xl bg-brand-charcoal border border-white/5 space-y-3">
                   <h4 className="text-sm font-display font-bold text-brand-warmWhite flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-brand-yellow shrink-0" />
+                    <CheckCircle2 className="w-4 h-4 text-brand-amber shrink-0" />
                     <span>{svc.title}</span>
                   </h4>
                   <p className="text-xs text-brand-grey leading-relaxed">
@@ -147,7 +147,7 @@ export default function LocalLandingPage({ data }: { data: LocalPageProps }) {
                   <ul className="space-y-1.5 pt-2 border-t border-white/5 text-[11px] text-brand-warmWhite">
                     {svc.deliverables.map((del, dIdx) => (
                       <li key={dIdx} className="flex items-center gap-1.5 text-brand-grey">
-                        <span className="text-brand-yellow">•</span>
+                        <span className="text-brand-amber">•</span>
                         <span>{del}</span>
                       </li>
                     ))}
@@ -170,7 +170,7 @@ export default function LocalLandingPage({ data }: { data: LocalPageProps }) {
 
         {/* Local FAQ Section */}
         <section className="bg-[#0E0E0E] border border-white/10 rounded-3xl p-8 sm:p-10 space-y-6">
-          <div className="flex items-center gap-2 text-brand-yellow text-xs font-mono uppercase tracking-widest font-bold">
+          <div className="flex items-center gap-2 text-brand-amber text-xs font-mono uppercase tracking-widest font-bold">
             <HelpCircle className="w-4 h-4" />
             <span>LOCAL FAQS FOR {data.primaryLocation.toUpperCase()}</span>
           </div>
@@ -198,11 +198,11 @@ export default function LocalLandingPage({ data }: { data: LocalPageProps }) {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
             
             <div className="md:col-span-6 space-y-4">
-              <span className="text-xs font-mono uppercase tracking-widest text-brand-yellow font-bold block">
+              <span className="text-xs font-mono uppercase tracking-widest text-brand-amber font-bold block">
                 LOCAL HEADQUARTERS & NAP
               </span>
               <h3 className="text-xl font-display font-bold text-brand-warmWhite">
-                MR K Digital Growth Agency
+                VizCore Digital Consultancy
               </h3>
               <p className="text-xs text-brand-grey leading-relaxed">
                 Direct founder-led growth agency by Karuppasamy M. Serving businesses across {data.localities.join(", ")}.
@@ -210,16 +210,16 @@ export default function LocalLandingPage({ data }: { data: LocalPageProps }) {
 
               <div className="space-y-2 pt-2 border-t border-white/[0.08] text-xs text-brand-warmWhite">
                 <p className="flex items-center gap-2">
-                  <MapPin className="w-4 h-4 text-brand-yellow shrink-0" />
+                  <MapPin className="w-4 h-4 text-brand-amber shrink-0" />
                   <span>{siteConfig.contact.address.streetAddress}, {siteConfig.contact.address.addressLocality}, TN - {siteConfig.contact.address.postalCode}</span>
                 </p>
                 <p className="flex items-center gap-2">
-                  <Phone className="w-4 h-4 text-brand-yellow shrink-0" />
-                  <a href={`tel:${siteConfig.contact.phone}`} className="hover:text-brand-yellow">{siteConfig.contact.phone}</a>
+                  <Phone className="w-4 h-4 text-brand-amber shrink-0" />
+                  <a href={`tel:${siteConfig.contact.phone}`} className="hover:text-brand-amber">{siteConfig.contact.phone}</a>
                 </p>
                 <p className="flex items-center gap-2">
-                  <Mail className="w-4 h-4 text-brand-yellow shrink-0" />
-                  <a href={`mailto:${siteConfig.contact.email}`} className="hover:text-brand-yellow">{siteConfig.contact.email}</a>
+                  <Mail className="w-4 h-4 text-brand-amber shrink-0" />
+                  <a href={`mailto:${siteConfig.contact.email}`} className="hover:text-brand-amber">{siteConfig.contact.email}</a>
                 </p>
               </div>
             </div>
@@ -227,7 +227,7 @@ export default function LocalLandingPage({ data }: { data: LocalPageProps }) {
             <div className="md:col-span-6">
               <div className="w-full h-52 rounded-2xl overflow-hidden border border-white/10">
                 <iframe
-                  title={`MR K Agency — ${data.primaryLocation} Map`}
+                  title={`VizCore — ${data.primaryLocation} Map`}
                   src={`https://maps.google.com/maps?q=${encodeURIComponent(data.primaryLocation + ', Tamil Nadu, India')}&t=&z=13&ie=UTF8&iwloc=&output=embed`}
                   width="100%"
                   height="100%"
@@ -243,20 +243,20 @@ export default function LocalLandingPage({ data }: { data: LocalPageProps }) {
         </section>
 
         {/* CTA Banner */}
-        <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-brand-secondaryBlack via-brand-charcoal to-brand-secondaryBlack border border-brand-yellow/30 flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-brand-secondaryBlack via-brand-charcoal to-brand-secondaryBlack border border-brand-amber/30 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
             <h4 className="text-xl font-display font-bold text-brand-warmWhite uppercase">
               Ready to dominate your market in {data.primaryLocation}?
             </h4>
             <p className="text-xs text-brand-grey mt-1">
-              Speak directly with founder Karuppasamy M (Mr K) for a tailored growth roadmap.
+              Speak directly with founder Karuppasamy M for a tailored growth roadmap.
             </p>
           </div>
           <a
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto px-8 py-3.5 bg-brand-yellow text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-[#F2CA2C] transition-all flex items-center justify-center gap-2 shrink-0 shadow-lg"
+            className="w-full sm:w-auto px-8 py-3.5 bg-brand-amber text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-[#F2CA2C] transition-all flex items-center justify-center gap-2 shrink-0 shadow-lg"
           >
             <span>Start Your Consultation</span>
             <ArrowRight className="w-3.5 h-3.5" />

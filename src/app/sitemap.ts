@@ -46,7 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...coreRoutes.map((route) => ({
       url: `${baseUrl}${route}`,
       lastModified: currentDate,
-      changeFrequency: (route === '' ? 'daily' : 'weekly') as const,
+      changeFrequency: route === '' ? ('daily' as const) : ('weekly' as const),
       priority: route === '' ? 1.0 : 0.85,
     })),
     ...serviceRoutes.map((route) => ({

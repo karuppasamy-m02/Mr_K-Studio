@@ -1,7 +1,8 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { MessageCircle, Menu, X, ArrowRight } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { ArrowUpRight, Instagram, Menu, X, MessageCircle } from 'lucide-react';
 import { siteConfig } from '@/data/config';
 
 export default function Navbar() {
@@ -11,14 +12,14 @@ export default function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 30);
+      setScrolled(window.scrollY > 24);
 
       const sections = ['home', 'about', 'services', 'work', 'packages', 'reviews', 'contact'];
       for (const sectionId of sections) {
         const el = document.getElementById(sectionId);
         if (el) {
           const rect = el.getBoundingClientRect();
-          if (rect.top <= 200 && rect.bottom >= 200) {
+          if (rect.top <= 180 && rect.bottom >= 180) {
             setActiveSection(sectionId);
             break;
           }
@@ -30,21 +31,27 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    document.body.style.overflow = mobileMenuOpen ? 'hidden' : '';
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [mobileMenuOpen]);
+
   const navLinks = [
     { name: 'Home', href: '#home', id: 'home' },
     { name: 'About', href: '#about', id: 'about' },
     { name: 'Services', href: '#services', id: 'services' },
     { name: 'Work', href: '#work', id: 'work' },
-    { name: 'Packages', href: '#packages', id: 'packages' },
+    { name: 'Pricing', href: '#packages', id: 'packages' },
     { name: 'Reviews', href: '#reviews', id: 'reviews' },
-    { name: 'Contact', href: '#contact', id: 'contact' },
   ];
 
   const handleNavClick = (e, href) => {
     e.preventDefault();
     setMobileMenuOpen(false);
 
-    if (window.location.pathname !== '/') {
+    if (typeof window !== 'undefined' && window.location.pathname !== '/') {
       window.location.href = `/${href}`;
       return;
     }
@@ -55,46 +62,40 @@ export default function Navbar() {
     }
   };
 
-  const whatsappQuickUrl = `https://wa.me/${siteConfig.contact.whatsappRaw}?text=${encodeURIComponent("Hello MR K! I would like to discuss a digital branding & growth project for my business.")}`;
+  const whatsappQuickUrl = `https://wa.me/${siteConfig.contact.whatsappRaw}?text=${encodeURIComponent(
+    'Hello VizCore! I would like to book a digital consultancy call for my business.'
+  )}`;
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-colors duration-200 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-[#080808]/95 backdrop-blur-md border-b border-white/[0.08] py-4'
-          : 'bg-[#080808] border-b border-white/[0.06] py-5'
+          ? 'bg-black/92 backdrop-blur-xl border-b border-white/10 py-2.5 shadow-[0_8px_30px_rgba(0,0,0,0.45)]'
+          : 'bg-black/80 backdrop-blur-md border-b border-white/[0.07] py-3.5'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
-          
-          {/* Brand Identity / Logo */}
+        <div className="flex items-center justify-between gap-4">
+          {/* Seamless Dark VizCore Wordmark Logo (large, crisp, zero box, zero repeated text) */}
           <a
             href="#home"
             onClick={(e) => handleNavClick(e, '#home')}
-            className="flex items-center gap-3.5 group focus:outline-none"
-            aria-label="MR K Studio Home"
+            className="flex items-center group focus-amber shrink-0"
+            aria-label="VizCore Digital Consultancy Home"
           >
-            <div className="w-10 h-10 rounded-full overflow-hidden border border-white/[0.15] group-hover:border-[#FFD700] transition-colors bg-[#080808] flex items-center justify-center p-0.5 shrink-0">
-              <img
-                src="/logo/mrk-logo.png"
-                alt="MR K Logo"
-                className="w-full h-full object-cover rounded-full"
-                loading="eager"
-              />
-            </div>
-            <div className="flex flex-col text-left">
-              <span className="font-display font-extrabold text-lg tracking-wider text-white group-hover:text-[#FFD700] transition-colors leading-none">
-                MR K
-              </span>
-              <span className="text-[9px] tracking-[0.2em] uppercase text-[#A1A1A1] font-medium mt-1">
-                Studio
-              </span>
-            </div>
+            <img
+              src="/logo/vizcore-dark.png"
+              alt="VizCore Digital Consultancy"
+              className="h-9 sm:h-11 lg:h-12 w-auto object-contain select-none mix-blend-lighten transition-transform duration-200 group-hover:scale-[1.03]"
+              loading="eager"
+            />
           </a>
 
-          {/* Centered Navigation Links */}
-          <nav className="hidden md:flex items-center space-x-7 text-xs uppercase font-display tracking-[0.18em] font-medium">
+          {/* Center Minimal Navigation */}
+          <nav
+            aria-label="Primary Navigation"
+            className="hidden lg:flex items-center gap-1"
+          >
             {navLinks.map((link) => {
               const isActive = activeSection === link.id;
               return (
@@ -102,113 +103,162 @@ export default function Navbar() {
                   key={link.name}
                   href={link.href}
                   onClick={(e) => handleNavClick(e, link.href)}
-                  className={`transition-colors py-1 relative ${
+                  className={`relative px-4 py-2 text-[11px] font-mono uppercase tracking-[0.16em] transition-colors duration-200 ${
                     isActive
-                      ? 'text-[#FFD700] font-bold'
-                      : 'text-[#A1A1A1] hover:text-[#FFD700]'
+                      ? 'text-white font-semibold'
+                      : 'text-white/60 hover:text-white'
                   }`}
                 >
-                  {link.name}
                   {isActive && (
-                    <span className="absolute -bottom-1 left-0 right-0 h-[1.5px] bg-[#FFD700]" />
+                    <motion.span
+                      layoutId="nav-active-underline"
+                      transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                      className="absolute left-3 right-3 -bottom-0.5 h-[2px] bg-[#FFC107]"
+                    />
                   )}
+                  {link.name}
                 </a>
               );
             })}
           </nav>
 
-          {/* Right Action / Contact CTA */}
-          <div className="hidden sm:flex items-center gap-3">
+          {/* Right Actions (White / Black / Yellow) */}
+          <div className="hidden sm:flex items-center gap-2 shrink-0">
+            <a
+              href={siteConfig.socials.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-2.5 border border-white/15 text-white hover:border-[#FFC107] hover:bg-[#FFC107] hover:text-black transition-all duration-200"
+              aria-label="VizCore Instagram (@the.vizcore)"
+              title="Follow @the.vizcore on Instagram"
+            >
+              <Instagram className="w-4 h-4" />
+            </a>
+
             <a
               href={whatsappQuickUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2.5 rounded-none bg-transparent text-[#A1A1A1] hover:text-[#FFD700] border border-white/[0.1] hover:border-[#FFD700]/60 transition-all"
-              aria-label="Direct WhatsApp Message"
-              title="Chat on WhatsApp (+91 8270374293)"
+              className="p-2.5 border border-white/15 text-white hover:border-[#FFC107] hover:bg-[#FFC107] hover:text-black transition-all duration-200"
+              aria-label="Chat with VizCore on WhatsApp"
+              title="WhatsApp VizCore"
             >
-              <MessageCircle className="w-4 h-4 text-[#FFD700]" />
+              <MessageCircle className="w-4 h-4" />
             </a>
 
             <a
               href="#contact"
               onClick={(e) => handleNavClick(e, '#contact')}
-              className="px-5 py-2.5 rounded-none bg-[#FFD700] text-[#080808] font-display font-bold text-xs uppercase tracking-[0.14em] hover:bg-[#E5C100] active:scale-[0.98] transition-all flex items-center gap-2 group"
+              className="px-6 py-2.5 bg-[#FFC107] text-black hover:bg-white font-display font-bold text-[11px] uppercase tracking-[0.16em] transition-colors duration-200 flex items-center gap-2 group"
             >
-              <span>Let&apos;s Talk</span>
-              <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
+              <span>Consult</span>
+              <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </a>
           </div>
 
-          {/* Mobile Hamburger Button */}
+          {/* Mobile Controls */}
           <div className="flex sm:hidden items-center gap-2">
             <a
-              href={whatsappQuickUrl}
+              href={siteConfig.socials.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 text-[#FFD700] border border-white/[0.1]"
-              aria-label="WhatsApp"
+              className="p-2 border border-white/15 text-[#FFC107]"
+              aria-label="Instagram @the.vizcore"
             >
-              <MessageCircle className="w-4 h-4" />
+              <Instagram className="w-4 h-4" />
             </a>
-
             <button
+              type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 text-white border border-white/[0.1] hover:border-[#FFD700] focus:outline-none"
-              aria-label="Toggle Navigation Menu"
+              className="p-2 border border-white/15 text-white hover:border-[#FFC107] transition-colors focus-amber"
+              aria-label="Toggle Menu"
+              aria-expanded={mobileMenuOpen}
             >
-              {mobileMenuOpen ? <X className="w-5 h-5 text-[#FFD700]" /> : <Menu className="w-5 h-5" />}
+              {mobileMenuOpen ? <X className="w-5 h-5 text-[#FFC107]" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
-
         </div>
       </div>
 
-      {/* Mobile Drawer */}
-      <div
-        className={`fixed inset-0 top-[65px] bg-[#080808]/98 z-40 transition-all duration-300 md:hidden flex flex-col justify-between px-6 py-8 border-t border-white/[0.08] ${
-          mobileMenuOpen ? 'opacity-100 pointer-events-auto translate-y-0' : 'opacity-0 pointer-events-none -translate-y-2'
-        }`}
-      >
-        <div className="flex flex-col space-y-4">
-          <p className="text-[10px] uppercase tracking-[0.25em] text-[#FFD700] font-bold pb-2 border-b border-white/[0.08]">
-            Index
-          </p>
-          {navLinks.map((link) => {
-            const isActive = activeSection === link.id;
-            return (
-              <a
-                key={link.name}
-                href={link.href}
-                onClick={(e) => handleNavClick(e, link.href)}
-                className={`text-sm font-display tracking-wider uppercase py-2 flex items-center justify-between border-b border-white/[0.04] ${
-                  isActive ? 'text-[#FFD700] font-bold' : 'text-[#A1A1A1] hover:text-white'
-                }`}
-              >
-                <span>{link.name}</span>
-                <span className="text-xs text-[#A1A1A1]/50">→</span>
-              </a>
-            );
-          })}
-        </div>
-
-        <div className="pt-6 border-t border-white/[0.08] space-y-3">
-          <div className="text-[11px] text-[#A1A1A1] space-y-0.5">
-            <p className="text-white font-bold">MR K Studio</p>
-            <p>Tiruchirappalli, Tamil Nadu, India</p>
-            <p className="text-[#FFD700]">{siteConfig.contact.phone}</p>
-          </div>
-
-          <a
-            href="#contact"
-            onClick={(e) => handleNavClick(e, '#contact')}
-            className="w-full py-3.5 bg-[#FFD700] text-[#080808] font-display font-bold text-xs uppercase tracking-widest flex items-center justify-center gap-2"
+      {/* Dark Mobile Navigation Drawer */}
+      <AnimatePresence>
+        {mobileMenuOpen && (
+          <motion.div
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -10 }}
+            transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
+            className="fixed inset-x-0 top-[70px] bottom-0 bg-[#060606]/98 backdrop-blur-2xl z-40 sm:hidden flex flex-col justify-between px-6 py-8 border-t border-white/10 overflow-y-auto"
           >
-            <span>Start a Project</span>
-            <ArrowRight className="w-3.5 h-3.5" />
-          </a>
-        </div>
-      </div>
+            <div className="space-y-1">
+              <p className="font-mono text-[10px] uppercase tracking-[0.26em] text-[#FFC107] pb-4 border-b border-white/10">
+                Navigation
+              </p>
+              {navLinks.map((link, i) => {
+                const isActive = activeSection === link.id;
+                return (
+                  <motion.a
+                    key={link.name}
+                    href={link.href}
+                    onClick={(e) => handleNavClick(e, link.href)}
+                    initial={{ opacity: 0, x: -10 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: i * 0.035, duration: 0.25 }}
+                    className={`flex items-center justify-between py-4 border-b border-white/10 font-display text-2xl font-bold tracking-tight ${
+                      isActive ? 'text-[#FFC107]' : 'text-white/75'
+                    }`}
+                  >
+                    <span className="flex items-center gap-4">
+                      <span className={`font-mono text-[11px] ${isActive ? 'text-[#FFC107]' : 'text-white/35'}`}>
+                        0{i + 1}
+                      </span>
+                      {link.name}
+                    </span>
+                    <ArrowUpRight className={`w-5 h-5 ${isActive ? 'text-[#FFC107]' : 'opacity-40'}`} />
+                  </motion.a>
+                );
+              })}
+            </div>
+
+            <div className="pt-8 space-y-4">
+              <div className="flex items-center justify-between text-xs border-t border-white/10 pt-5">
+                <span className="font-mono text-[10px] uppercase tracking-wider text-white/55">
+                  A company of MR K
+                </span>
+                <a
+                  href={siteConfig.socials.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-[#FFC107] font-mono text-[11px] font-semibold"
+                >
+                  <Instagram className="w-3.5 h-3.5" />
+                  @the.vizcore
+                </a>
+              </div>
+
+              <div className="grid grid-cols-2 gap-3">
+                <a
+                  href={whatsappQuickUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="py-3.5 border border-white/20 text-white font-mono text-[11px] uppercase tracking-wider flex items-center justify-center gap-2"
+                >
+                  <MessageCircle className="w-4 h-4 text-[#FFC107]" />
+                  WhatsApp
+                </a>
+                <a
+                  href="#contact"
+                  onClick={(e) => handleNavClick(e, '#contact')}
+                  className="py-3.5 bg-[#FFC107] text-black font-display font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-1.5"
+                >
+                  Consult
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+              </div>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </header>
   );
 }

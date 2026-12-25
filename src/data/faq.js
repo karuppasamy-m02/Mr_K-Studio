@@ -1,6 +1,6 @@
-export const faqData = [
+﻿export const faqData = [
   {
-    question: "How does MR K help businesses in Trichy grow their digital presence?",
+    question: "How does VizCore help businesses in Trichy grow their digital presence?",
     answer: "We offer end-to-end 360° growth services: from modern brand identity and high-converting website development to active social media management, cinematic reel creation, and targeted local SEO. We ensure your business is easily discoverable when customers in Trichy and Tamil Nadu search for your products or services."
   },
   {
@@ -16,8 +16,8 @@ export const faqData = [
     answer: "Yes! While digital asset creation, video editing, and management are carried out continuously, on-site physical photography, drone footage, and cinematic video shoots across Trichy (Thillai Nagar, Cantonment, Srirangam, etc.) are available and quoted transparently based on project requirements."
   },
   {
-    question: "Why should we work directly with MR K instead of a generic agency?",
-    answer: "MR K offers direct founder-led attention, zero corporate bureaucracy, transparent pricing, and deep local market understanding combined with international aesthetic standards. You work with a dedicated partner committed to measurable business growth, not junior account handlers."
+    question: "Why should we work directly with VizCore instead of a generic agency?",
+    answer: "VizCore offers direct founder-led attention, zero corporate bureaucracy, transparent pricing, and deep local market understanding combined with international aesthetic standards. You work with a dedicated partner committed to measurable business growth, not junior account handlers."
   },
   {
     question: "How do you handle revisions and deliverables?",

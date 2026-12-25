@@ -1,96 +1,64 @@
+'use client';
+
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, CheckCircle2, Award, MapPin } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { ArrowUpRight, Instagram } from 'lucide-react';
 import { siteConfig } from '@/data/config';
 
 export default function FounderPreview() {
   return (
-    <section className="py-24 bg-brand-deepBlack border-t border-white/[0.08]">
+    <section className="relative py-16 sm:py-24 bg-[#0A0A0A] border-t border-white/[0.08]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div className="bg-[#0E0E0E] border border-brand-yellow/30 rounded-3xl p-8 sm:p-12 relative overflow-hidden shadow-2xl">
-          {/* Subtle Ambient Light */}
-          <div className="absolute top-0 right-0 w-80 h-80 bg-brand-yellow/[0.04] rounded-full blur-3xl pointer-events-none" />
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            
-            {/* Left: Founder Avatar / Monogram Card */}
-            <div className="lg:col-span-4 flex flex-col items-center text-center">
-              <div className="w-40 h-40 sm:w-48 sm:h-48 rounded-full overflow-hidden border-2 border-brand-yellow bg-brand-deepBlack p-1.5 shadow-[0_0_30px_rgba(255,217,67,0.2)] mb-4">
-                <img
-                  src="/logo/mrk-logo.png"
-                  alt="Karuppasamy M (Mr K) — Founder & Lead Strategist"
-                  className="w-full h-full object-cover rounded-full"
-                />
-              </div>
-              <h3 className="font-display font-black text-xl text-brand-warmWhite">
-                Karuppasamy M
+        <motion.div
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
+          className="p-7 sm:p-12 rounded-3xl bg-[#0E0E0E] border border-white/[0.09] grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
+        >
+          <div className="lg:col-span-4 space-y-4">
+            <img
+              src="/logo/vizcore-dark.png"
+              alt="VizCore Digital Consultancy"
+              className="h-11 sm:h-12 w-auto object-contain mix-blend-lighten"
+            />
+            <div>
+              <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#FFC107]">
+                Principal Consultant
+              </p>
+              <h3 className="font-display font-bold text-xl sm:text-2xl text-white mt-1">
+                {siteConfig.founder.name}
               </h3>
-              <p className="text-xs font-mono uppercase tracking-widest text-brand-yellow mt-0.5">
-                Known as "Mr K"
-              </p>
-              <p className="text-[11px] text-brand-grey flex items-center gap-1 mt-1">
-                <MapPin className="w-3 h-3 text-brand-yellow" />
-                <span>Tiruchirappalli, Tamil Nadu</span>
-              </p>
+              <p className="text-xs text-[#9A9AA0] mt-0.5">Founder · VizCore</p>
             </div>
-
-            {/* Right: Bio & Authority */}
-            <div className="lg:col-span-8 space-y-4 text-left">
-              <div className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-brand-yellow font-bold">
-                <Award className="w-4 h-4" />
-                <span>MEET THE FOUNDER</span>
-              </div>
-
-              <h2 className="text-2xl sm:text-3xl font-display font-black text-brand-warmWhite uppercase leading-tight">
-                "WE DON'T MAKE NOISE. WE BUILD DIGITAL ASSETS THAT PRODUCE REVENUE."
-              </h2>
-
-              <p className="text-xs sm:text-sm text-brand-grey leading-relaxed">
-                {siteConfig.founder.bio}
-              </p>
-
-              <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-brand-warmWhite">
-                <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-brand-yellow shrink-0" />
-                  <span>Direct founder strategy on every client account</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-brand-yellow shrink-0" />
-                  <span>20+ Commercial partnerships in Tamil Nadu</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-brand-yellow shrink-0" />
-                  <span>Full-stack Web + Performance Marketing</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-brand-yellow shrink-0" />
-                  <span>Trichy local market authority & regional reach</span>
-                </div>
-              </div>
-
-              <div className="pt-4 flex flex-wrap items-center gap-4">
-                <Link
-                  href="/about/karuppasamy-m"
-                  className="px-6 py-3 bg-brand-yellow text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-[#F2CA2C] transition-all flex items-center gap-2"
-                >
-                  <span>Read Full Founder Bio & Credentials</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
-
-                <Link
-                  href="/links"
-                  className="px-6 py-3 border border-white/20 text-brand-warmWhite font-display font-semibold text-xs uppercase tracking-wider hover:border-brand-yellow hover:text-brand-yellow transition-all"
-                >
-                  View All Verified Profiles
-                </Link>
-              </div>
-            </div>
-
           </div>
 
-        </div>
+          <div className="lg:col-span-5">
+            <p className="text-sm sm:text-base text-[#D4D4D8] leading-relaxed">
+              &ldquo;Good design removes friction. Great consultancy turns clarity, speed, and visibility into lasting business equity.&rdquo;
+            </p>
+          </div>
 
+          <div className="lg:col-span-3 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+            <Link
+              href="/about/karuppasamy-m"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-white text-[#060606] hover:bg-[#FFC107] font-display font-bold text-xs uppercase tracking-[0.14em] transition-colors"
+            >
+              Read Profile
+              <ArrowUpRight className="w-4 h-4" />
+            </Link>
+            <a
+              href={siteConfig.socials.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full border border-white/15 text-[#FFC107] hover:border-[#FFC107] font-mono text-[11px] transition-colors"
+            >
+              <Instagram className="w-3.5 h-3.5" />
+              {siteConfig.socials.instagramHandle}
+            </a>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

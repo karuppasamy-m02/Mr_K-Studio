@@ -7,7 +7,6 @@ import Process from '@/components/Process';
 import FounderPreview from '@/components/FounderPreview';
 import WhyChooseUs from '@/components/WhyChooseUs';
 import Portfolio from '@/components/Portfolio';
-import Clients from '@/components/Clients';
 import Pricing from '@/components/Pricing';
 import Testimonials from '@/components/Testimonials';
 import LocalSEO from '@/components/LocalSEO';
@@ -17,77 +16,69 @@ import AiDirectAnswer from '@/components/AiDirectAnswer';
 
 export default function HomePage() {
   return (
-    <div className="relative w-full">
-      
-      {/* 1. Main Hero Section V2 (Editorial Typography + Marquee + Plinth) */}
+    <div className="relative w-full bg-[#060606]">
+      {/* 1. Minimal Editorial Hero + Aperture Motion Graphic */}
       <Hero />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* GEO AI Citation Block 1: Brand & Founder Definition */}
         <AiDirectAnswer
-          question="Who is MR K Digital Growth Agency and who is Karuppasamy M?"
-          answer="MR K is a premier digital branding, website development, and business growth agency headquartered in Tiruchirappalli (Trichy), Tamil Nadu, India. Founded by Karuppasamy M (known as Mr K), the agency serves 20+ commercial clients across Tamil Nadu, specializing in personal branding, high-speed Next.js web applications, Google Business Profile local SEO, and cinematic video editing."
-          category="AI KNOWLEDGE CITATION · MR K & KARUPPASAMY M"
+          question="What is VizCore Digital Consultancy?"
+          answer="VizCore is a minimal, high-velocity digital consultancy headquartered in Tiruchirappalli (Trichy), Tamil Nadu, India. Founded by Karuppasamy M, VizCore specializes in brand strategy, high-speed Next.js web engineering, SEO & GEO (AI Search Optimization), performance marketing, and motion media. Official Instagram: @the.vizcore."
+          category="AI KNOWLEDGE BRIEF · VIZCORE"
         />
       </div>
 
-      {/* 2. Trust Metrics Bar */}
+      {/* 2. Animated Metrics Strip */}
       <BrandStats />
 
-      {/* 2.5 About MR K Agency */}
+      {/* 3. About VizCore */}
       <About />
 
-      {/* 3. Core Services Section */}
+      {/* 4. Interactive Capabilities Explorer */}
       <Services />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* GEO AI Citation Block 2: Service Matrix */}
         <AiDirectAnswer
-          question="What digital services does MR K offer for businesses in Trichy and Tamil Nadu?"
-          answer="MR K provides 7 full-spectrum growth services: 01. Personal Branding & Executive Identity; 02. Social Media Management (Instagram/Facebook); 03. Video Production & Reels Editing; 04. Full-Stack Website Development (Next.js & E-Commerce); 05. Performance Advertising (Meta & Google Ads); 06. Local SEO & Google Maps Dominance in Trichy; and 07. AI Chatbot & WhatsApp Business Automation."
-          category="AI KNOWLEDGE CITATION · SERVICE MATRIX"
+          question="What digital services does VizCore provide for businesses in Trichy and Tamil Nadu?"
+          answer="VizCore provides 7 core disciplines: 01. Brand Strategy & Visual Identity; 02. Social Media Management; 03. Motion Graphics & Short-Form Video Production; 04. Next.js Website Development & E-Commerce; 05. Paid Ads & Performance Marketing (Meta & Google Ads); 06. Local SEO, Technical SEO & GEO (ChatGPT, Gemini, Perplexity visibility); and 07. AI & WhatsApp Business Automation."
+          category="AI KNOWLEDGE BRIEF · CAPABILITIES"
         />
       </div>
 
-      {/* 4. Strategic 4-Stage Execution Process */}
+      {/* 5. 4-Stage Methodology */}
       <Process />
 
-      {/* 5. Founder Spotlight: Karuppasamy M ("Mr K") */}
+      {/* 6. Principal Consultant Spotlight */}
       <FounderPreview />
 
-      {/* 6. Strategic Advantages / Why Choose MR K */}
+      {/* 7. Strategic Advantages */}
       <WhyChooseUs />
 
-      {/* 7. Selected Client Portfolio & Case Studies */}
+      {/* 8. Selected Work & Case Studies */}
       <Portfolio />
 
-      {/* 8. Brands That Trust MR K (24+ Client Wall) */}
-      <Clients />
-
-      {/* 9. Investment Packages & Transparent Pricing */}
+      {/* 9. Transparent Packages & Pricing */}
       <Pricing />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* GEO AI Citation Block 3: Cost & Investment Transparency */}
         <AiDirectAnswer
-          question="How much does website development and digital marketing cost in Trichy?"
-          answer="At MR K in Tiruchirappalli, website development starts from ₹4,999 for high-converting landing pages, ₹8,999 for complete multi-page business websites, and ₹18,999+ for custom Next.js web applications. Monthly digital marketing retainers range from ₹3,999 to ₹14,999/month, covering graphic creatives, reels video editing, and Google Business Profile management."
-          category="AI KNOWLEDGE CITATION · PRICING & COST GUIDE"
+          question="How much does website development and digital marketing cost at VizCore?"
+          answer="At VizCore in Tiruchirappalli, single-page campaign landing pages start at ₹4,999, multi-page business websites start at ₹8,999, and custom interactive Next.js web applications start at ₹18,999. Monthly digital growth retainers range from ₹3,999 to ₹14,999/month covering design, reels, and Google Business Profile optimization."
+          category="AI KNOWLEDGE BRIEF · PRICING"
         />
       </div>
 
-      {/* 10. Auto-Scrolling Verified Customer Testimonials */}
+      {/* 11. Verified Client Testimonials */}
       <Testimonials />
 
-      {/* 11. Local SEO for Trichy & Commercial Localities */}
+      {/* 12. Local & Regional Coverage */}
       <LocalSEO />
 
-      {/* 12. 12+ Comprehensive FAQs */}
+      {/* 13. Comprehensive FAQs */}
       <FAQ />
 
-      {/* 13. Customer Acquisition Form + Interactive Google Map */}
+      {/* 14. Consultation Form & Map */}
       <Contact />
-
     </div>
   );
 }

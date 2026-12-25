@@ -1,5 +1,4 @@
 import React from 'react';
-import { Sparkles } from 'lucide-react';
 
 interface AiDirectAnswerProps {
   question: string;
@@ -7,22 +6,23 @@ interface AiDirectAnswerProps {
   category?: string;
 }
 
-export default function AiDirectAnswer({ question, answer, category = "QUICK ANSWER / AI SUMMARY" }: AiDirectAnswerProps) {
+export default function AiDirectAnswer({
+  question,
+  answer,
+  category = 'VIZCORE KNOWLEDGE BRIEF',
+}: AiDirectAnswerProps) {
   return (
     <aside
-      aria-label={`Direct Answer: ${question}`}
-      className="my-8 p-5 sm:p-6 bg-[#0E0E0E] border-l-4 border-brand-yellow border-y border-r border-white/[0.08] rounded-r-2xl text-left shadow-lg"
+      aria-label={question}
+      className="my-10 p-6 sm:p-8 rounded-2xl bg-[#0E0E0E] border border-white/[0.08] border-l-2 border-l-[#FFC107]"
     >
-      <div className="flex items-center gap-2 mb-2 text-[10px] font-mono uppercase tracking-[0.2em] text-brand-yellow font-bold">
-        <Sparkles className="w-3.5 h-3.5" />
-        <span>{category}</span>
-      </div>
-      <h3 className="font-display font-bold text-sm sm:text-base text-brand-warmWhite mb-2">
+      <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#FFC107] mb-2">
+        {category}
+      </p>
+      <h3 className="font-display font-bold text-base sm:text-lg text-white mb-2">
         {question}
       </h3>
-      <p className="text-xs sm:text-sm text-brand-grey leading-relaxed">
-        {answer}
-      </p>
+      <p className="text-sm text-[#A1A1AA] leading-relaxed max-w-4xl">{answer}</p>
     </aside>
   );
 }

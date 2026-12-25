@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React, { useState } from 'react';
 import Link from 'next/link';
@@ -17,7 +17,7 @@ export default function ReviewSubmitPage() {
     if (!name || !review) return;
 
     // Direct WhatsApp prefilled verification to founder Karuppasamy M
-    const message = `*NEW CLIENT VERIFIED REVIEW*\n\n*Name:* ${name}\n*Company:* ${company || 'Independent Client'}\n*Rating:* ${'⭐'.repeat(rating)}\n\n*Review:*\n"${review}"\n\nSubmitted via MR K Client Review Portal`;
+    const message = `*NEW CLIENT VERIFIED REVIEW*\n\n*Name:* ${name}\n*Company:* ${company || 'Independent Client'}\n*Rating:* ${'⭐'.repeat(rating)}\n\n*Review:*\n"${review}"\n\nSubmitted via VizCore Client Review Portal`;
     const whatsappUrl = `https://wa.me/${siteConfig.contact.whatsappRaw}?text=${encodeURIComponent(message)}`;
 
     // Open WhatsApp in new tab
@@ -29,18 +29,18 @@ export default function ReviewSubmitPage() {
     <div className="pt-28 pb-20 bg-brand-deepBlack text-brand-warmWhite min-h-screen text-left">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         
-        <Link href="/" className="inline-flex items-center gap-1.5 text-xs font-mono text-brand-grey hover:text-brand-yellow transition-colors">
+        <Link href="/" className="inline-flex items-center gap-1.5 text-xs font-mono text-brand-grey hover:text-brand-amber transition-colors">
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to Home</span>
         </Link>
 
         <header className="space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-mono font-bold">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-amber/10 border border-brand-amber/30 text-brand-amber text-xs font-mono font-bold">
             <Star className="w-3.5 h-3.5" />
             <span>CLIENT REPUTATION</span>
           </div>
           <h1 className="text-3xl sm:text-4xl font-display font-black uppercase tracking-tight">
-            Share Your Experience With MR K
+            Share Your Experience With VizCore
           </h1>
           <p className="text-xs sm:text-sm text-brand-grey leading-relaxed">
             Your honest feedback directly supports Karuppasamy M and helps prospective businesses in Tamil Nadu choose the right growth partner.
@@ -48,8 +48,8 @@ export default function ReviewSubmitPage() {
         </header>
 
         {submitted ? (
-          <div className="bg-[#0E0E0E] border border-brand-yellow/30 rounded-3xl p-8 sm:p-12 text-center space-y-6">
-            <div className="w-16 h-16 rounded-full bg-brand-yellow/10 border border-brand-yellow/40 flex items-center justify-center mx-auto text-brand-yellow">
+          <div className="bg-[#0E0E0E] border border-brand-amber/30 rounded-3xl p-8 sm:p-12 text-center space-y-6">
+            <div className="w-16 h-16 rounded-full bg-brand-amber/10 border border-brand-amber/40 flex items-center justify-center mx-auto text-brand-amber">
               <CheckCircle2 className="w-8 h-8" />
             </div>
             <div className="space-y-2">
@@ -66,14 +66,14 @@ export default function ReviewSubmitPage() {
                 href={siteConfig.socials.googleBusiness}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-3 bg-brand-yellow text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-[#F2CA2C] transition-all flex items-center gap-2"
+                className="px-6 py-3 bg-brand-amber text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-[#F2CA2C] transition-all flex items-center gap-2"
               >
                 <span>Post on Google Business Profile</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
               <Link
                 href="/"
-                className="px-6 py-3 border border-white/20 text-brand-warmWhite font-display font-bold text-xs uppercase tracking-wider hover:border-brand-yellow transition-all"
+                className="px-6 py-3 border border-white/20 text-brand-warmWhite font-display font-bold text-xs uppercase tracking-wider hover:border-brand-amber transition-all"
               >
                 Return to Homepage
               </Link>
@@ -84,7 +84,7 @@ export default function ReviewSubmitPage() {
             
             {/* Rating Stars */}
             <div className="space-y-2">
-              <label className="text-xs font-mono uppercase tracking-wider text-brand-yellow font-bold block">
+              <label className="text-xs font-mono uppercase tracking-wider text-brand-amber font-bold block">
                 Overall Experience Rating
               </label>
               <div className="flex items-center gap-2">
@@ -99,7 +99,7 @@ export default function ReviewSubmitPage() {
                     <Star
                       className={`w-7 h-7 ${
                         star <= rating
-                          ? 'text-brand-yellow fill-brand-yellow'
+                          ? 'text-brand-amber fill-brand-amber'
                           : 'text-brand-charcoal'
                       }`}
                     />
@@ -123,7 +123,7 @@ export default function ReviewSubmitPage() {
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="e.g. Anand R."
-                className="w-full px-4 py-3 bg-brand-charcoal border border-white/10 rounded-xl text-xs sm:text-sm text-brand-warmWhite focus:border-brand-yellow focus:outline-none"
+                className="w-full px-4 py-3 bg-brand-charcoal border border-white/10 rounded-xl text-xs sm:text-sm text-brand-warmWhite focus:border-brand-amber focus:outline-none"
               />
             </div>
 
@@ -138,7 +138,7 @@ export default function ReviewSubmitPage() {
                 value={company}
                 onChange={(e) => setCompany(e.target.value)}
                 placeholder="e.g. Apex Health Clinic, Thillai Nagar"
-                className="w-full px-4 py-3 bg-brand-charcoal border border-white/10 rounded-xl text-xs sm:text-sm text-brand-warmWhite focus:border-brand-yellow focus:outline-none"
+                className="w-full px-4 py-3 bg-brand-charcoal border border-white/10 rounded-xl text-xs sm:text-sm text-brand-warmWhite focus:border-brand-amber focus:outline-none"
               />
             </div>
 
@@ -153,14 +153,14 @@ export default function ReviewSubmitPage() {
                 rows={5}
                 value={review}
                 onChange={(e) => setReview(e.target.value)}
-                placeholder="How did MR K and Karuppasamy M help your brand grow? What results did you achieve?"
-                className="w-full px-4 py-3 bg-brand-charcoal border border-white/10 rounded-xl text-xs sm:text-sm text-brand-warmWhite focus:border-brand-yellow focus:outline-none"
+                placeholder="How did VizCore and Karuppasamy M help your brand grow? What results did you achieve?"
+                className="w-full px-4 py-3 bg-brand-charcoal border border-white/10 rounded-xl text-xs sm:text-sm text-brand-warmWhite focus:border-brand-amber focus:outline-none"
               />
             </div>
 
             <button
               type="submit"
-              className="w-full py-4 bg-brand-yellow text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-[#F2CA2C] transition-all flex items-center justify-center gap-2 shadow-lg"
+              className="w-full py-4 bg-brand-amber text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-[#F2CA2C] transition-all flex items-center justify-center gap-2 shadow-lg"
             >
               <MessageSquare className="w-4 h-4" />
               <span>Submit & Forward Verified Review</span>

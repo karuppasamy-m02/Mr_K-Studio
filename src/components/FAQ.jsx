@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle, MessageCircle } from 'lucide-react';
 import { faqData } from '../data/faq';
@@ -11,18 +11,18 @@ export default function FAQ() {
     setOpenIndex(openIndex === idx ? null : idx);
   };
 
-  const whatsappAskUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello MR K! I have a question regarding your digital growth services.")}`;
+  const whatsappAskUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello VizCore! I have a question regarding your digital growth services.")}`;
 
   return (
     <section className="relative py-28 bg-brand-secondaryBlack border-t border-white/5 overflow-hidden">
       {/* Background Ambience */}
-      <div className="absolute top-1/3 left-1/4 w-[500px] h-[500px] bg-brand-yellow/5 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/3 left-1/4 w-[500px] h-[500px] bg-brand-amber/5 rounded-full blur-[140px] pointer-events-none" />
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-semibold uppercase tracking-widest font-display">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-amber/10 border border-brand-amber/30 text-brand-amber text-xs font-semibold uppercase tracking-widest font-display">
             <HelpCircle className="w-3.5 h-3.5" />
             <span>Got Questions?</span>
           </div>
@@ -53,8 +53,8 @@ export default function FAQ() {
                     {item.question}
                   </span>
                   <div
-                    className={`p-2 rounded-full bg-brand-charcoal text-brand-yellow shrink-0 transition-transform duration-300 ${
-                      isOpen ? 'rotate-180 bg-brand-yellow text-brand-deepBlack' : ''
+                    className={`p-2 rounded-full bg-brand-charcoal text-brand-amber shrink-0 transition-transform duration-300 ${
+                      isOpen ? 'rotate-180 bg-brand-amber text-brand-deepBlack' : ''
                     }`}
                   >
                     <ChevronDown className="w-4 h-4" />
@@ -94,7 +94,7 @@ export default function FAQ() {
             href={whatsappAskUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="px-5 py-2.5 rounded-full bg-brand-charcoal text-brand-yellow border border-brand-yellow/30 hover:bg-brand-yellow hover:text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2"
+            className="px-5 py-2.5 rounded-full bg-brand-charcoal text-brand-amber border border-brand-amber/30 hover:bg-brand-amber hover:text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2"
           >
             <MessageCircle className="w-4 h-4" />
             <span>Ask on WhatsApp</span>

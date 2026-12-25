@@ -2,106 +2,60 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, HelpCircle, MessageCircle, Sparkles } from 'lucide-react';
+import { Plus, Minus } from 'lucide-react';
 import { faqData } from '@/data/faq';
-import { siteConfig } from '@/data/config';
-import { getFaqJsonLd } from '@/data/seo-schema';
 
 export default function FAQ() {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
-  const [activeCategory, setActiveCategory] = useState<string>('All');
-
-  const categories = ['All', 'About & Founder', 'Services', 'Pricing', 'Technical SEO'];
-
-  const filteredFaqs = activeCategory === 'All' 
-    ? faqData 
-    : faqData.filter(f => f.category === activeCategory);
-
-  const toggle = (idx: number) => {
-    setOpenIndex(openIndex === idx ? null : idx);
-  };
-
-  const faqSchema = getFaqJsonLd(faqData);
+  const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <section className="relative py-28 bg-[#080808] border-t border-white/5 overflow-hidden">
-      {/* Linked FAQPage Schema for Search Results Rich Snippets */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
-        {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-14 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-mono uppercase tracking-widest">
-            <HelpCircle className="w-3.5 h-3.5" />
-            <span>Frequently Answered Questions</span>
+    <section id="faq" className="relative py-20 sm:py-28 bg-[#060606] border-t border-white/[0.08]">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="space-y-4 mb-12 text-left sm:text-center">
+          <div className="inline-flex items-center gap-3 font-mono text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-[#FFC107]">
+            <span className="w-6 h-px bg-[#FFC107]" />
+            <span>FAQ</span>
+            <span className="hidden sm:inline-block w-6 h-px bg-[#FFC107]" />
           </div>
-          <h2 className="text-3xl sm:text-4xl font-display font-black text-brand-warmWhite uppercase tracking-tight">
-            FREQUENTLY ASKED QUESTIONS
+          <h2 className="font-display font-bold text-3xl sm:text-5xl text-white uppercase tracking-tight">
+            Common <span className="text-[#FFC107]">questions.</span>
           </h2>
-          <p className="text-xs sm:text-sm text-brand-grey leading-relaxed">
-            Direct, transparent answers regarding our agency, pricing, founder Karuppasamy M, and project execution.
-          </p>
-
-          {/* Category Pills */}
-          <div className="flex flex-wrap items-center justify-center gap-2 pt-4">
-            {categories.map((cat) => (
-              <button
-                key={cat}
-                onClick={() => setActiveCategory(cat)}
-                className={`px-3 py-1 text-xs font-mono uppercase tracking-wider transition-all ${
-                  activeCategory === cat
-                    ? 'bg-brand-yellow text-brand-deepBlack font-bold'
-                    : 'bg-[#141414] text-brand-grey hover:text-brand-warmWhite border border-white/10'
-                }`}
-              >
-                {cat}
-              </button>
-            ))}
-          </div>
         </div>
 
-        {/* FAQ Accordion List */}
-        <div className="space-y-3">
-          {filteredFaqs.map((item, idx) => {
+        <div className="divide-y divide-white/[0.08] border-y border-white/[0.08]">
+          {faqData.map((item, idx) => {
             const isOpen = openIndex === idx;
-
             return (
-              <div
-                key={idx}
-                className="bg-[#0E0E0E] rounded-xl border border-white/[0.08] overflow-hidden transition-all duration-200"
-              >
+              <div key={item.question}>
                 <button
-                  onClick={() => toggle(idx)}
-                  className="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 focus:outline-none"
+                  type="button"
+                  onClick={() => setOpenIndex(isOpen ? -1 : idx)}
+                  className="w-full py-5 sm:py-6 flex items-center justify-between gap-4 text-left group"
                   aria-expanded={isOpen}
                 >
-                  <span className="font-display font-bold text-sm sm:text-base text-brand-warmWhite pr-2">
-                    {item.question}
-                  </span>
-                  <div
-                    className={`p-1.5 rounded-full bg-brand-charcoal text-brand-yellow shrink-0 transition-transform duration-300 ${
-                      isOpen ? 'rotate-180 bg-brand-yellow text-brand-deepBlack' : ''
+                  <span
+                    className={`font-display font-semibold text-base sm:text-lg transition-colors ${
+                      isOpen ? 'text-[#FFC107]' : 'text-white group-hover:text-[#FFC107]'
                     }`}
                   >
-                    <ChevronDown className="w-4 h-4" />
-                  </div>
+                    {item.question}
+                  </span>
+                  <span className="shrink-0 w-8 h-8 rounded-full border border-white/15 flex items-center justify-center text-[#FFC107]">
+                    {isOpen ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
+                  </span>
                 </button>
-
-                <AnimatePresence>
+                <AnimatePresence initial={false}>
                   {isOpen && (
                     <motion.div
                       initial={{ height: 0, opacity: 0 }}
                       animate={{ height: 'auto', opacity: 1 }}
                       exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.25 }}
+                      transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
+                      className="overflow-hidden"
                     >
-                      <div className="px-5 sm:px-6 pb-6 pt-1 text-xs sm:text-sm text-brand-grey leading-relaxed border-t border-white/[0.04]">
+                      <p className="pb-6 pr-10 text-sm sm:text-base text-[#9A9AA0] leading-relaxed">
                         {item.answer}
-                      </div>
+                      </p>
                     </motion.div>
                   )}
                 </AnimatePresence>
@@ -109,28 +63,6 @@ export default function FAQ() {
             );
           })}
         </div>
-
-        {/* Direct WhatsApp Callout */}
-        <div className="mt-12 text-center p-6 rounded-2xl bg-[#0E0E0E] border border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="text-left">
-            <h4 className="text-sm font-display font-bold text-brand-warmWhite">
-              Have a specific business inquiry not listed here?
-            </h4>
-            <p className="text-xs text-brand-grey">
-              Speak directly with Karuppasamy M (Mr K) on WhatsApp.
-            </p>
-          </div>
-          <a
-            href={`https://wa.me/${siteConfig.contact.whatsappRaw}?text=${encodeURIComponent("Hello Karuppasamy M! I have a question regarding MR K growth services.")}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-5 py-2.5 rounded-none bg-brand-charcoal text-brand-yellow border border-brand-yellow/30 hover:bg-brand-yellow hover:text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2"
-          >
-            <MessageCircle className="w-4 h-4" />
-            <span>Ask on WhatsApp</span>
-          </a>
-        </div>
-
       </div>
     </section>
   );

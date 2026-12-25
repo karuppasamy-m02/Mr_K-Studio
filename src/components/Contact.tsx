@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
@@ -107,7 +107,7 @@ export default function Contact() {
   };
 
   const generateMailto = () => {
-    const subject = encodeURIComponent(`Project Inquiry: ${formData.businessName || 'New Client'} — MR K`);
+    const subject = encodeURIComponent(`Project Inquiry: ${formData.businessName || 'New Client'} — VizCore`);
     const body = encodeURIComponent(formatEnquiryMessage(formData));
     return `mailto:${siteConfig.contact.email}?subject=${subject}&body=${body}`;
   };
@@ -115,21 +115,21 @@ export default function Contact() {
   return (
     <section id="contact" className="relative py-28 bg-brand-deepBlack border-t border-white/5 overflow-hidden">
       {/* Background Lighting */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[700px] h-[500px] bg-brand-yellow/5 rounded-full blur-[150px] pointer-events-none -z-10" />
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[700px] h-[500px] bg-brand-amber/5 rounded-full blur-[150px] pointer-events-none -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-semibold uppercase tracking-widest font-display">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-amber/10 border border-brand-amber/30 text-brand-amber text-xs font-semibold uppercase tracking-widest font-display">
             <Sparkles className="w-3.5 h-3.5" />
             <span>Customer Acquisition System</span>
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-black text-brand-warmWhite uppercase tracking-tight">
-            START YOUR PROJECT WITH MR K
+            START YOUR PROJECT WITH VizCore
           </h2>
           <p className="text-base text-brand-grey max-w-2xl mx-auto leading-relaxed">
-            Fill out your project details below to instantly generate a structured WhatsApp briefing for Karuppasamy M (Mr K). We review and respond within hours.
+            Fill out your project details below to instantly generate a structured WhatsApp briefing for Karuppasamy M. We review and respond within hours.
           </p>
         </div>
 
@@ -141,7 +141,7 @@ export default function Contact() {
             
             <div className="bg-[#0E0E0E] border border-white/10 rounded-3xl p-7 space-y-5 shadow-xl text-left">
               <div>
-                <span className="text-[11px] uppercase tracking-wider text-brand-yellow font-bold font-mono block mb-1">
+                <span className="text-[11px] uppercase tracking-wider text-brand-amber font-bold font-mono block mb-1">
                   DIRECT CONSULTATION
                 </span>
                 <h3 className="text-2xl font-display font-black text-brand-warmWhite">
@@ -158,7 +158,7 @@ export default function Contact() {
                   href={`https://wa.me/${siteConfig.contact.whatsappRaw}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-3.5 p-3.5 rounded-xl bg-brand-charcoal border border-white/5 hover:border-brand-yellow/50 transition-all group"
+                  className="flex items-center gap-3.5 p-3.5 rounded-xl bg-brand-charcoal border border-white/5 hover:border-brand-amber/50 transition-all group"
                 >
                   <div className="w-10 h-10 rounded-lg bg-[#25D366]/20 border border-[#25D366]/40 flex items-center justify-center text-[#25D366] group-hover:scale-105 transition-transform">
                     <MessageCircle className="w-5 h-5" />
@@ -167,14 +167,14 @@ export default function Contact() {
                     <span className="text-[10px] uppercase tracking-wider text-brand-grey font-semibold block">
                       Direct WhatsApp
                     </span>
-                    <span className="text-sm font-display font-bold text-brand-warmWhite group-hover:text-brand-yellow transition-colors">
+                    <span className="text-sm font-display font-bold text-brand-warmWhite group-hover:text-brand-amber transition-colors">
                       {siteConfig.contact.phone}
                     </span>
                   </div>
                 </a>
 
                 <div className="flex items-center gap-3.5 p-3.5 rounded-xl bg-brand-charcoal border border-white/5">
-                  <div className="w-10 h-10 rounded-lg bg-brand-yellow/15 border border-brand-yellow/40 flex items-center justify-center text-brand-yellow">
+                  <div className="w-10 h-10 rounded-lg bg-brand-amber/15 border border-brand-amber/40 flex items-center justify-center text-brand-amber">
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
@@ -188,7 +188,7 @@ export default function Contact() {
                 </div>
 
                 <div className="flex items-center gap-3.5 p-3.5 rounded-xl bg-brand-charcoal border border-white/5">
-                  <div className="w-10 h-10 rounded-lg bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-brand-yellow">
+                  <div className="w-10 h-10 rounded-lg bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-brand-amber">
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
@@ -209,7 +209,7 @@ export default function Contact() {
                 </span>
                 <div className="w-full h-44 rounded-xl overflow-hidden border border-white/10 relative">
                   <iframe
-                    title="MR K Agency Headquarters Tiruchirappalli Map"
+                    title="VizCore Headquarters Tiruchirappalli Map"
                     src="https://maps.google.com/maps?q=Tiruchirappalli%2C%20Tamil%20Nadu%2C%20India&t=&z=13&ie=UTF8&iwloc=&output=embed"
                     width="100%"
                     height="100%"
@@ -224,7 +224,7 @@ export default function Contact() {
 
             {/* Zero Spam Guarantee */}
             <div className="bg-[#0E0E0E] p-5 rounded-2xl border border-white/10 space-y-1.5 text-left">
-              <div className="flex items-center gap-2 text-brand-yellow text-xs font-semibold uppercase tracking-wider">
+              <div className="flex items-center gap-2 text-brand-amber text-xs font-semibold uppercase tracking-wider">
                 <ShieldCheck className="w-4 h-4" />
                 <span>Confidentiality & Privacy</span>
               </div>
@@ -237,7 +237,7 @@ export default function Contact() {
 
           {/* Right Column: Project Enquiry Form */}
           <div className="lg:col-span-7">
-            <div className="bg-[#0E0E0E] rounded-3xl p-7 sm:p-10 border border-brand-yellow/30 shadow-2xl relative text-left">
+            <div className="bg-[#0E0E0E] rounded-3xl p-7 sm:p-10 border border-brand-amber/30 shadow-2xl relative text-left">
               
               {submitted ? (
                 <motion.div
@@ -245,7 +245,7 @@ export default function Contact() {
                   animate={{ opacity: 1, scale: 1 }}
                   className="text-center py-10 space-y-6"
                 >
-                  <div className="w-16 h-16 rounded-full bg-brand-yellow/20 border-2 border-brand-yellow mx-auto flex items-center justify-center text-brand-yellow">
+                  <div className="w-16 h-16 rounded-full bg-brand-amber/20 border-2 border-brand-amber mx-auto flex items-center justify-center text-brand-amber">
                     <CheckCircle className="w-9 h-9" />
                   </div>
 
@@ -254,7 +254,7 @@ export default function Contact() {
                       Briefing Ready for WhatsApp!
                     </h3>
                     <p className="text-xs sm:text-sm text-brand-grey max-w-md mx-auto leading-relaxed">
-                      Your project inquiry has been formatted. Click below to deliver your brief directly to Karuppasamy M (Mr K).
+                      Your project inquiry has been formatted. Click below to deliver your brief directly to Karuppasamy M.
                     </p>
                   </div>
 
@@ -271,7 +271,7 @@ export default function Contact() {
 
                     <a
                       href={generateMailto()}
-                      className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-brand-charcoal text-brand-warmWhite hover:text-brand-yellow font-display font-semibold text-xs uppercase tracking-wider border border-white/10 transition-colors flex items-center justify-center gap-2"
+                      className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-brand-charcoal text-brand-warmWhite hover:text-brand-amber font-display font-semibold text-xs uppercase tracking-wider border border-white/10 transition-colors flex items-center justify-center gap-2"
                     >
                       <Mail className="w-4 h-4" />
                       <span>Send Via Email</span>
@@ -280,7 +280,7 @@ export default function Contact() {
 
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="text-xs text-brand-grey hover:text-brand-yellow underline pt-2 block mx-auto"
+                    className="text-xs text-brand-grey hover:text-brand-amber underline pt-2 block mx-auto"
                   >
                     ← Edit or Submit Another Briefing
                   </button>
@@ -292,7 +292,7 @@ export default function Contact() {
                     {/* Full Name */}
                     <div className="space-y-1.5">
                       <label className="text-xs uppercase tracking-wider text-brand-warmWhite font-semibold font-display">
-                        Your Name <span className="text-brand-yellow">*</span>
+                        Your Name <span className="text-brand-amber">*</span>
                       </label>
                       <input
                         type="text"
@@ -300,7 +300,7 @@ export default function Contact() {
                         value={formData.fullName}
                         onChange={handleChange}
                         placeholder="e.g. Anand Kumar"
-                        className={`w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-yellow transition-colors ${
+                        className={`w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-amber transition-colors ${
                           errors.fullName ? 'border-red-500' : 'border-white/10'
                         }`}
                       />
@@ -310,7 +310,7 @@ export default function Contact() {
                     {/* Business Name */}
                     <div className="space-y-1.5">
                       <label className="text-xs uppercase tracking-wider text-brand-warmWhite font-semibold font-display">
-                        Business / Brand Name <span className="text-brand-yellow">*</span>
+                        Business / Brand Name <span className="text-brand-amber">*</span>
                       </label>
                       <input
                         type="text"
@@ -318,7 +318,7 @@ export default function Contact() {
                         value={formData.businessName}
                         onChange={handleChange}
                         placeholder="e.g. Apex Traders"
-                        className={`w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-yellow transition-colors ${
+                        className={`w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-amber transition-colors ${
                           errors.businessName ? 'border-red-500' : 'border-white/10'
                         }`}
                       />
@@ -330,7 +330,7 @@ export default function Contact() {
                     {/* WhatsApp */}
                     <div className="space-y-1.5">
                       <label className="text-xs uppercase tracking-wider text-brand-warmWhite font-semibold font-display">
-                        WhatsApp Number <span className="text-brand-yellow">*</span>
+                        WhatsApp Number <span className="text-brand-amber">*</span>
                       </label>
                       <input
                         type="tel"
@@ -338,7 +338,7 @@ export default function Contact() {
                         value={formData.whatsapp}
                         onChange={handleChange}
                         placeholder="e.g. +91 98765 43210"
-                        className={`w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-yellow transition-colors ${
+                        className={`w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-amber transition-colors ${
                           errors.whatsapp ? 'border-red-500' : 'border-white/10'
                         }`}
                       />
@@ -356,7 +356,7 @@ export default function Contact() {
                         value={formData.email}
                         onChange={handleChange}
                         placeholder="e.g. contact@business.com"
-                        className="w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border border-white/10 text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-yellow transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border border-white/10 text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-amber transition-colors"
                       />
                     </div>
                   </div>
@@ -365,7 +365,7 @@ export default function Contact() {
                     {/* Location */}
                     <div className="space-y-1.5">
                       <label className="text-xs uppercase tracking-wider text-brand-warmWhite font-semibold font-display">
-                        Location / City <span className="text-brand-yellow">*</span>
+                        Location / City <span className="text-brand-amber">*</span>
                       </label>
                       <input
                         type="text"
@@ -373,7 +373,7 @@ export default function Contact() {
                         value={formData.location}
                         onChange={handleChange}
                         placeholder="e.g. Thillai Nagar, Trichy"
-                        className={`w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-yellow transition-colors ${
+                        className={`w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-amber transition-colors ${
                           errors.location ? 'border-red-500' : 'border-white/10'
                         }`}
                       />
@@ -389,7 +389,7 @@ export default function Contact() {
                         name="budget"
                         value={formData.budget}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border border-white/10 text-sm text-brand-warmWhite focus:outline-none focus:border-brand-yellow transition-colors"
+                        className="w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border border-white/10 text-sm text-brand-warmWhite focus:outline-none focus:border-brand-amber transition-colors"
                       >
                         {budgetTiers.map((b) => (
                           <option key={b} value={b} className="bg-brand-deepBlack text-brand-warmWhite">
@@ -409,7 +409,7 @@ export default function Contact() {
                       name="service"
                       value={formData.service}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border border-white/10 text-sm text-brand-warmWhite focus:outline-none focus:border-brand-yellow transition-colors"
+                      className="w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border border-white/10 text-sm text-brand-warmWhite focus:outline-none focus:border-brand-amber transition-colors"
                     >
                       {servicesList.map((svc) => (
                         <option key={svc} value={svc} className="bg-brand-deepBlack text-brand-warmWhite">
@@ -422,7 +422,7 @@ export default function Contact() {
                   {/* Project Details */}
                   <div className="space-y-1.5">
                     <label className="text-xs uppercase tracking-wider text-brand-warmWhite font-semibold font-display">
-                      Project Goals & Vision <span className="text-brand-yellow">*</span>
+                      Project Goals & Vision <span className="text-brand-amber">*</span>
                     </label>
                     <textarea
                       name="projectDetails"
@@ -430,7 +430,7 @@ export default function Contact() {
                       value={formData.projectDetails}
                       onChange={handleChange}
                       placeholder="Tell us about your brand challenges, current website, or growth goals..."
-                      className={`w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-yellow transition-colors ${
+                      className={`w-full px-4 py-3 rounded-xl bg-brand-secondaryBlack border text-sm text-brand-warmWhite placeholder:text-neutral-600 focus:outline-none focus:border-brand-amber transition-colors ${
                         errors.projectDetails ? 'border-red-500' : 'border-white/10'
                       }`}
                     />
@@ -440,7 +440,7 @@ export default function Contact() {
                   {/* Submit Button */}
                   <button
                     type="submit"
-                    className="w-full py-4 px-8 rounded-none bg-brand-yellow text-brand-deepBlack font-display font-extrabold text-xs uppercase tracking-[0.16em] hover:bg-[#F2CA2C] active:scale-[0.98] transition-all shadow-[0_0_25px_rgba(255,217,67,0.4)] flex items-center justify-center gap-2 group"
+                    className="w-full py-4 px-8 rounded-none bg-brand-amber text-brand-deepBlack font-display font-extrabold text-xs uppercase tracking-[0.16em] hover:bg-[#F2CA2C] active:scale-[0.98] transition-all shadow-[0_0_25px_rgba(255,217,67,0.4)] flex items-center justify-center gap-2 group"
                   >
                     <span>Submit & Open WhatsApp Briefing</span>
                     <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />

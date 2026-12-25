@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import React from 'react';
 import { motion } from 'framer-motion';
@@ -31,20 +31,20 @@ export default function LocalSEO() {
   ];
 
   const handleLocalEnquiry = () => {
-    const text = "Hello MR K! My business is located in Tiruchirappalli (Trichy) and I would like to discuss local digital marketing and branding.";
+    const text = "Hello VizCore! My business is located in Tiruchirappalli (Trichy) and I would like to discuss local digital marketing and branding.";
     window.open(buildWhatsAppUrl(text), '_blank');
   };
 
   return (
     <section id="trichy-local" className="relative py-28 bg-brand-deepBlack border-t border-white/5 overflow-hidden">
       {/* Background Lighting */}
-      <div className="absolute top-1/2 right-10 w-[550px] h-[550px] bg-brand-yellow/5 rounded-full blur-[150px] pointer-events-none" />
+      <div className="absolute top-1/2 right-10 w-[550px] h-[550px] bg-brand-amber/5 rounded-full blur-[150px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="max-w-3xl mb-16 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow text-xs font-semibold uppercase tracking-widest font-display">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-amber/10 border border-brand-amber/30 text-brand-amber text-xs font-semibold uppercase tracking-widest font-display">
             <MapPin className="w-3.5 h-3.5" />
             <span>Rooted in Tiruchirappalli</span>
           </div>
@@ -69,12 +69,12 @@ export default function LocalSEO() {
                 When consumers in Tiruchirappalli search for your products, clinic, showroom, or professional services, generic agencies from metropolitan cities lack the on-the-ground understanding of Trichy's regional consumer psychology.
               </p>
               <p className="text-xs sm:text-sm text-brand-grey leading-relaxed">
-                <strong className="text-brand-warmWhite">MR K</strong> combines deep familiarity with Trichy's bustling commercial districts with high-standard creative design and technical precision, ensuring your brand stands head and shoulders above local competitors.
+                <strong className="text-brand-warmWhite">VizCore</strong> combines deep familiarity with Trichy's bustling commercial districts with high-standard creative design and technical precision, ensuring your brand stands head and shoulders above local competitors.
               </p>
 
               {/* Keyword Cloud Badges (Natural SEO Architecture) */}
               <div className="pt-4 border-t border-white/10">
-                <p className="text-[11px] uppercase tracking-wider text-brand-yellow font-bold font-display mb-3 flex items-center gap-1.5">
+                <p className="text-[11px] uppercase tracking-wider text-brand-amber font-bold font-display mb-3 flex items-center gap-1.5">
                   <Search className="w-3.5 h-3.5" />
                   <span>Specialized Local Competencies</span>
                 </p>
@@ -82,7 +82,7 @@ export default function LocalSEO() {
                   {localKeywords.map((kw, idx) => (
                     <span
                       key={idx}
-                      className="text-xs px-3 py-1.5 rounded-full bg-brand-charcoal text-brand-warmWhite/90 border border-white/5 hover:border-brand-yellow/40 transition-colors"
+                      className="text-xs px-3 py-1.5 rounded-full bg-brand-charcoal text-brand-warmWhite/90 border border-white/5 hover:border-brand-amber/40 transition-colors"
                     >
                       {kw}
                     </span>
@@ -92,7 +92,7 @@ export default function LocalSEO() {
             </div>
 
             {/* Local Consultation CTA Strip */}
-            <div className="p-6 rounded-3xl bg-gradient-to-r from-brand-secondaryBlack via-brand-charcoal to-brand-secondaryBlack border border-brand-yellow/30 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xl">
+            <div className="p-6 rounded-3xl bg-gradient-to-r from-brand-secondaryBlack via-brand-charcoal to-brand-secondaryBlack border border-brand-amber/30 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xl">
               <div>
                 <h4 className="text-base font-display font-bold text-brand-warmWhite">
                   Have a business in Tiruchirappalli?
@@ -103,7 +103,7 @@ export default function LocalSEO() {
               </div>
               <button
                 onClick={handleLocalEnquiry}
-                className="w-full sm:w-auto px-6 py-3 rounded-full bg-brand-yellow text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-brand-yellowHover transition-all flex items-center justify-center gap-2 shrink-0 shadow-md"
+                className="w-full sm:w-auto px-6 py-3 rounded-full bg-brand-amber text-brand-deepBlack font-display font-bold text-xs uppercase tracking-wider hover:bg-brand-amberHover transition-all flex items-center justify-center gap-2 shrink-0 shadow-md"
               >
                 <span>Connect Locally</span>
                 <PhoneCall className="w-3.5 h-3.5" />
@@ -123,7 +123,7 @@ export default function LocalSEO() {
                     Providing digital services for businesses situated in:
                   </p>
                 </div>
-                <div className="p-2.5 rounded-xl bg-brand-charcoal text-brand-yellow border border-brand-yellow/20">
+                <div className="p-2.5 rounded-xl bg-brand-charcoal text-brand-amber border border-brand-amber/20">
                   <Compass className="w-5 h-5" />
                 </div>
               </div>
@@ -133,10 +133,10 @@ export default function LocalSEO() {
                 {localities.map((loc, idx) => (
                   <div
                     key={idx}
-                    className="p-3 rounded-xl bg-brand-secondaryBlack/70 border border-white/5 space-y-0.5 hover:border-brand-yellow/30 transition-colors"
+                    className="p-3 rounded-xl bg-brand-secondaryBlack/70 border border-white/5 space-y-0.5 hover:border-brand-amber/30 transition-colors"
                   >
                     <div className="flex items-center gap-1.5">
-                      <span className="w-1.5 h-1.5 rounded-full bg-brand-yellow" />
+                      <span className="w-1.5 h-1.5 rounded-full bg-brand-amber" />
                       <h5 className="text-xs font-bold text-brand-warmWhite">{loc.name}</h5>
                     </div>
                     <p className="text-[10px] text-brand-grey pl-3">
@@ -149,7 +149,7 @@ export default function LocalSEO() {
               {/* Transparency Notice */}
               <div className="pt-4 border-t border-white/10">
                 <p className="text-[11px] text-brand-grey/80 leading-relaxed italic flex items-start gap-1.5">
-                  <ShieldCheck className="w-3.5 h-3.5 text-brand-yellow shrink-0 mt-0.5" />
+                  <ShieldCheck className="w-3.5 h-3.5 text-brand-amber shrink-0 mt-0.5" />
                   <span>
                     Service-area reference: We deliver digital branding, web design, and advertising solutions for businesses across these localities without claiming physical office branches in each neighborhood.
                   </span>
